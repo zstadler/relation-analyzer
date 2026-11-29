@@ -100,6 +100,7 @@ public class Report {
     }
 
     public boolean isValidForExport() {
-        return getReportItems().size() == 1 && getReportItems().get(0).getEndNodeDistances().size() == 1;
+        return getReportItems() != null && getReportItems().size() == 1
+                && getReportItems().get(0).getEndNodeDistances().size() == 1;
     }
 }
