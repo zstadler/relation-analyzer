@@ -3,6 +3,7 @@ package org.osmsurround.ra;
 import javax.validation.Valid;
 
 import org.osmsurround.ra.analyzer.AnalyzerService;
+import org.osmsurround.ra.analyzer.RelationLoadException;
 import org.osmsurround.ra.stats.RelationStatistics;
 import org.osmsurround.ra.stats.StatisticsService;
 import org.osmtools.ra.RelationGoneException;
@@ -35,6 +36,8 @@ public class RelationStatisticsController {
 			}
 		}
 		catch (RelationGoneException e) {
+		}
+		catch (RelationLoadException e) {
 		}
 		return null;
 	}

@@ -4,6 +4,7 @@ import javax.validation.Valid;
 
 import org.osmsurround.ra.AnalyzeRelationModel;
 import org.osmsurround.ra.analyzer.AnalyzeRelationService;
+import org.osmsurround.ra.analyzer.RelationLoadException;
 import org.osmsurround.ra.report.Report;
 import org.osmtools.ra.RelationGoneException;
 import org.springframework.beans.factory.annotation.Autowired;
@@ -28,6 +29,9 @@ public class AnalyzeMapController {
 		}
 		catch (RelationGoneException e) {
 			return new ModelAndView("analyzeResult", "report", new Report(true));
+		}
+		catch (RelationLoadException e) {
+			return new ModelAndView("analyzeResult", "report", new Report(e.getErrorCode()));
 		}
 	}
 

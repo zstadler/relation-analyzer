@@ -25,6 +25,6 @@ public class AnalyzeMapControllerTest extends TestBase {
 				HttpStatus.NOT_FOUND);
 		ModelAndView modelAndView = analyzeMapController.get(AnalyzeRelationControllerTest.createModel(), null);
 		assertEquals("analyzeResult", modelAndView.getViewName());
-		assertTrue(((Report)modelAndView.getModel().get("report")).isGone());
+		assertEquals("relation.not.found", ((Report)modelAndView.getModel().get("report")).getErrorCode());
 	}
 }

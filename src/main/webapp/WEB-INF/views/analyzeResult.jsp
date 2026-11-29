@@ -18,6 +18,12 @@
 <p><spring:message code="relation.gone.desc" /></p>
 </div>
 </c:if>
+<c:if test="${not empty report.errorCode}">
+<div class="alert alert-error">
+<h4 class="alert-heading"><spring:message code="${report.errorCode}"/></h4>
+<p><spring:message code="${report.errorCode}.desc" /></p>
+</div>
+</c:if>
 
 <c:if test="${report.validRelation}">
 <div class="well">
