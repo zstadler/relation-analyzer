@@ -3,6 +3,7 @@ package org.osmsurround.ra;
 import org.springframework.core.io.ClassPathResource;
 import org.springframework.http.HttpHeaders;
 import org.springframework.http.HttpMethod;
+import org.springframework.http.HttpStatus;
 import org.springframework.http.MediaType;
 import org.springframework.social.test.client.MockRestServiceServer;
 import org.springframework.social.test.client.RequestMatchers;
@@ -30,6 +31,16 @@ public abstract class TestUtils {
 				.andRespond(
 						ResponseCreators.withResponse(new ClassPathResource("/relations/" + relationId + ".xml",
 								ClassLoader.getSystemClassLoader()), responseHeaders));
+		return mockServer;
+	}
+
+	public static MockRestServiceServer prepareRestTemplateForStatus(RestTemplate restTemplate, long relationId,
+			HttpStatus status) {
+		MockRestServiceServer mockServer = MockRestServiceServer.createServer(restTemplate);
+		mockServer.expect(RequestMatchers.requestTo("https://api.openstreetmap.org/api/0.6/relation/" + relationId
+						+ "/full"))
+				.andExpect(RequestMatchers.method(HttpMethod.GET))
+				.andRespond(ResponseCreators.withResponse("", new HttpHeaders(), status, status.getReasonPhrase()));
 		return mockServer;
 	}
 

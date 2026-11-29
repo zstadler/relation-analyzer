@@ -31,12 +31,21 @@ public class Report {
     private RelationStatistics highwayStatistics;
     private RelationStatistics surfaceStatistics;
     private String elevationProfileJson;
+    private String errorCode;
 
     public Report() {
     }
 
     public Report(boolean gone) {
         this.gone = gone;
+    }
+
+    public Report(String errorCode) {
+        this.errorCode = errorCode;
+    }
+
+    public String getErrorCode() {
+        return errorCode;
     }
 
     public String getElevationProfileJson() {
@@ -100,6 +109,7 @@ public class Report {
     }
 
     public boolean isValidForExport() {
-        return getReportItems().size() == 1 && getReportItems().get(0).getEndNodeDistances().size() == 1;
+        return getReportItems() != null && getReportItems().size() == 1
+                && getReportItems().get(0).getEndNodeDistances().size() == 1;
     }
 }
