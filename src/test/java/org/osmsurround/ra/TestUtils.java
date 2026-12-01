@@ -20,6 +20,7 @@ public abstract class TestUtils {
 	public static final long RELATION_2807115_TRAM_15 = 2807115;
 	public static final long RELATION_73714_BUS = 73714;
 	public static final long RELATION_1903644_FERRY_F2 = 1903644;
+	public static final long RELATION_11118267_DISCONNECTED = 11118267;
 
 	public static MockRestServiceServer prepareRestTemplateForRelation(RestTemplate restTemplate, long relationId) {
 		MockRestServiceServer mockServer = MockRestServiceServer.createServer(restTemplate);
