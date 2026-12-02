@@ -46,6 +46,13 @@
 				<property name="readTimeout" value="90000" />
 			</bean>
 		</property>
+		<property name="interceptors">
+			<list>
+				<bean class="org.osmsurround.ra.utils.UserAgentInterceptor">
+					<constructor-arg value="relation-analyzer/${app.version} (+https://github.com/grundid/relation-analyzer)" />
+				</bean>
+			</list>
+		</property>
 	</bean>
 
 	<mvc:interceptors>
