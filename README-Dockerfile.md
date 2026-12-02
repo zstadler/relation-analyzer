@@ -6,7 +6,7 @@ Dockerfile in this repository creates Relation Analyzer instance running on port
 This image is based on Tomcat image. The relation search uses an Overpass API
 server. The image supports following environment variables:
 * `OVERPASS_URL` - Overpass API interpreter URL, by default
-  `https://overpass-api.de/api/interpreter`
+  `https://maps.vk.com/osm/tools/overpass/api/interpreter`
 * `SRTM_DIRECTORY` - directory where SRTM files are available
 
 

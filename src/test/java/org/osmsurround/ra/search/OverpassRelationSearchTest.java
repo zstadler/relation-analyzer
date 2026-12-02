@@ -25,7 +25,7 @@ import org.springframework.web.util.UriTemplate;
 
 public class OverpassRelationSearchTest extends TestBase {
 
-	private static final String OVERPASS_URL = "https://overpass-api.de/api/interpreter?data={data}";
+	private static final String OVERPASS_URL = "https://maps.vk.com/osm/tools/overpass/api/interpreter?data={data}";
 
 	@Autowired
 	private OverpassRelationSearch overpassRelationSearch;

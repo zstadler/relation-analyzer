@@ -1,6 +1,6 @@
 FROM tomcat:9-alpine
 
-ENV OVERPASS_URL=https://overpass-api.de/api/interpreter
+ENV OVERPASS_URL=https://maps.vk.com/osm/tools/overpass/api/interpreter
 
 COPY src /build/src
 COPY pom.xml /build
