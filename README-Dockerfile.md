@@ -19,12 +19,12 @@ docker build -t relation-analyzer .
 The `Docker image` GitHub Actions workflow builds the image on every push, pull
 request and manual run. On the default branch, when the `DOCKERHUB_TOKEN`
 secret is set, it also publishes the image to Docker Hub as
-`zstadler/relation-analyzer`, tagged `latest` and `sha-<commit>`.
+`<user>/relation-analyzer`, tagged `latest` and `sha-<commit>`.
 
 Publishing uses these GitHub repository settings:
 * `DOCKERHUB_TOKEN` secret - Docker Hub access token with write access
-* `DOCKERHUB_USERNAME` variable - Docker Hub account, by default the GitHub
-  account that owns the repository
+* `DOCKERHUB_USERNAME` variable - Docker Hub account `<user>`, by default the
+  GitHub account that owns the repository
 
 You can run the published image using command:
 ```
