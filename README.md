@@ -24,7 +24,8 @@ http://localhost:8080/relation-analyzer
 ## Docker
 
 GitHub Actions build a Docker image on every push, pull request and manual run,
-and publish it to Docker Hub as `<user>/relation-analyzer` for the default branch.
+and publish it to Docker Hub as `<user>/relation-analyzer` for the default branch
+when the `DOCKERHUB_TOKEN` secret is set.
 See [README-Dockerfile.md](README-Dockerfile.md) for details.
 
 ## Hacking
