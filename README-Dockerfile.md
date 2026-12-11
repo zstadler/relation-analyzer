@@ -19,24 +19,23 @@ docker build -t relation-analyzer .
 The `Docker image` GitHub Actions workflow builds the image on every push, pull
 request and manual run. On the default branch, when the `DOCKERHUB_TOKEN`
 secret is set, it also publishes the image to Docker Hub as
-`<user>/relation-analyzer`, tagged `latest` and `sha-<commit>`.
+`zstadler/relation-analyzer`, tagged `latest` and `sha-<commit>`.
 
 Publishing uses these GitHub repository settings:
 * `DOCKERHUB_TOKEN` secret - Docker Hub access token with write access
-* `DOCKERHUB_USERNAME` variable - Docker Hub account `<user>`, by default the
-  GitHub account that owns the repository
+* `DOCKERHUB_USERNAME` variable - Docker Hub account, by default the GitHub
+  account that owns the repository
 
 You can run the published image using command:
 ```
-docker run -p 8080:8080 <user>/relation-analyzer
+docker run -p 8080:8080 zstadler/relation-analyzer
 ```
 
 # Using docker-compose
 `docker-compose.yml` provides full environment for Relation Analyzer. It
 exposes Relation Analyzer on Docker host port 80. Set `OVERPASS_URL` there to
-use another Overpass API server. It uses the `<user>/relation-analyzer` image
-from Docker Hub, where `DOCKERHUB_USERNAME` sets `<user>`, by default
-`zstadler`.
+use another Overpass API server. It uses the `zstadler/relation-analyzer` image
+from Docker Hub. Set `DOCKERHUB_USERNAME` to use another Docker Hub account.
 
 To startup your environent use:
 ```
