@@ -18,13 +18,15 @@ docker build -t relation-analyzer .
 # Using the published image
 The `Docker image` GitHub Actions workflow builds the image on every push, pull
 request and manual run. On the default branch it also publishes the image to
-GitHub Container Registry as `ghcr.io/<owner>/relation-analyzer`, where
-`<owner>` is the GitHub account that owns the repository, tagged `latest` and
-`sha-<commit>`.
+Docker Hub as `<user>/relation-analyzer`, tagged `latest` and `sha-<commit>`.
+
+Publishing uses these GitHub repository settings:
+* `DOCKERHUB_USERNAME` variable - Docker Hub account `<user>`
+* `DOCKERHUB_TOKEN` secret - Docker Hub access token with write access
 
 You can run the published image using command:
 ```
-docker run -p 8080:8080 ghcr.io/<owner>/relation-analyzer
+docker run -p 8080:8080 <user>/relation-analyzer
 ```
 
 # Using docker-compose
