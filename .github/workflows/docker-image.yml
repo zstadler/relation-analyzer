@@ -2,7 +2,9 @@ name: Docker image
 
 on:
   push:
-  pull_request:
+    branches:
+      - deployment
+  pull_request:    
   workflow_dispatch:
 
 jobs:
