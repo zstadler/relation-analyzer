@@ -3,6 +3,7 @@ version: '2'
 services:
 
   relation-analyzer:
+    image: ${DOCKERHUB_USERNAME:-zstadler}/relation-analyzer
     restart: always
     build: .
     ports:

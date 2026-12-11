@@ -34,7 +34,9 @@ docker run -p 8080:8080 <user>/relation-analyzer
 # Using docker-compose
 `docker-compose.yml` provides full environment for Relation Analyzer. It
 exposes Relation Analyzer on Docker host port 80. Set `OVERPASS_URL` there to
-use another Overpass API server.
+use another Overpass API server. It uses the `<user>/relation-analyzer` image
+from Docker Hub, where `DOCKERHUB_USERNAME` sets `<user>`, by default
+`zstadler`.
 
 To startup your environent use:
 ```

@@ -26,6 +26,19 @@ http://localhost:8080/relation-analyzer
 GitHub Actions build a Docker image on every push, pull request and manual run,
 and publish it to Docker Hub as `<user>/relation-analyzer` for the default branch
 when the `DOCKERHUB_TOKEN` secret is set.
+
+To run the image from Docker Hub on http://localhost:8080/ use:
+```
+docker run -p 8080:8080 <user>/relation-analyzer
+```
+
+To run it with Docker Compose on http://localhost/ use:
+```
+DOCKERHUB_USERNAME=<user> docker compose up -d
+```
+`DOCKERHUB_USERNAME` defaults to `zstadler`. Add `--build` to build the image
+from the source instead.
+
 See [README-Dockerfile.md](README-Dockerfile.md) for details.
 
 ## Hacking
