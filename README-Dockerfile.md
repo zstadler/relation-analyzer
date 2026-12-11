@@ -7,7 +7,7 @@ This image is based on Tomcat image. The relation search uses an Overpass API
 server. The image supports following environment variables:
 * `OVERPASS_URL` - Overpass API interpreter URL, by default
   `https://overpass-api.de/api/interpreter`
-* `MAX_HEAP` - maximum Java heap size, by default `512m`; set it empty to
+* `RA_MAX_HEAP` - maximum Java heap size, by default `512m`; set it empty to
   use the JVM default
 * `SRTM_DIRECTORY` - directory where SRTM files are available
 
