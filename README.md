@@ -24,7 +24,8 @@ http://localhost:8080/relation-analyzer
 ## Docker
 
 GitHub Actions build a Docker image on every push, pull request and manual run,
-and publish it to `ghcr.io/zstadler/relation-analyzer` for the default branch.
+and publish it to `ghcr.io/<owner>/relation-analyzer` for the default branch,
+where `<owner>` is the GitHub account that owns the repository.
 See [README-Dockerfile.md](README-Dockerfile.md) for details.
 
 ## Hacking
