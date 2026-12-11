@@ -21,6 +21,25 @@ You can then access the Relation Analyzer with
 
 http://localhost:8080/relation-analyzer
 
+## Docker
+
+GitHub Actions build a Docker image on every push, pull request and manual run,
+and publish it to Docker Hub as `zstadler/relation-analyzer` for the default branch
+when the `DOCKERHUB_TOKEN` secret is set.
+
+To run the image from Docker Hub on http://localhost:8080/ use:
+```
+docker run -p 8080:8080 zstadler/relation-analyzer
+```
+
+To run it with Docker Compose on http://localhost/ use:
+```
+docker compose up -d
+```
+Add `--build` to build the image from the source instead.
+
+See [README-Dockerfile.md](README-Dockerfile.md) for details.
+
 ## Hacking
 
 The source code has some test case coverage so you should be fine to be 
