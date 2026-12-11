@@ -1,6 +1,7 @@
 FROM tomcat:9-alpine
 
 ENV OVERPASS_URL=https://overpass-api.de/api/interpreter
+ENV MAX_HEAP=512m
 
 COPY src /build/src
 COPY pom.xml /build

@@ -4,6 +4,10 @@ if [ -n "${OVERPASS_URL}" ] ; then
     CATALINA_OPTS="${CATALINA_OPTS} -DoverpassUrl=${OVERPASS_URL}"
 fi
 
+if [ -n "${MAX_HEAP}" ] ; then
+    CATALINA_OPTS="${CATALINA_OPTS} -Xmx${MAX_HEAP}"
+fi
+
 if [ -n "${SRTM_DIRECTORY}" ] ; then
     CATALINA_OPTS="${CATALINA_OPTS} -DsrtmDataDirectory=${SRTM_DIRECTORY}"
 fi
