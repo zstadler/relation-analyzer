@@ -15,6 +15,16 @@ You can build the image using command:
 docker build -t relation-analyzer .
 ```
 
+# Using the published image
+The `Docker image` GitHub Actions workflow builds the image on every push, pull
+request and manual run. On the default branch it also publishes the image to
+GitHub Container Registry, tagged `latest` and `sha-<commit>`.
+
+You can run the published image using command:
+```
+docker run -p 8080:8080 ghcr.io/zstadler/relation-analyzer
+```
+
 # Using docker-compose
 `docker-compose.yml` provides full environment for Relation Analyzer. It
 exposes Relation Analyzer on Docker host port 80. Set `OVERPASS_URL` there to

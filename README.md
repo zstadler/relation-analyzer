@@ -21,6 +21,12 @@ You can then access the Relation Analyzer with
 
 http://localhost:8080/relation-analyzer
 
+## Docker
+
+GitHub Actions build a Docker image on every push, pull request and manual run,
+and publish it to `ghcr.io/zstadler/relation-analyzer` for the default branch.
+See [README-Dockerfile.md](README-Dockerfile.md) for details.
+
 ## Hacking
 
 The source code has some test case coverage so you should be fine to be 
