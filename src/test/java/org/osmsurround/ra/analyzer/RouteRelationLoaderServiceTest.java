@@ -8,9 +8,12 @@ import org.osmsurround.ra.TestUtils;
 import org.osmtools.ra.context.RelationLoaderService;
 import org.osmtools.ra.data.Relation;
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.core.io.ClassPathResource;
+import org.springframework.core.io.Resource;
 import org.springframework.http.HttpHeaders;
 import org.springframework.http.HttpStatus;
 import org.springframework.social.test.client.ResponseCreators;
+import org.springframework.util.FileCopyUtils;
 import org.springframework.web.client.RestTemplate;
 
 public class RouteRelationLoaderServiceTest extends TestBase {
@@ -26,6 +29,12 @@ public class RouteRelationLoaderServiceTest extends TestBase {
 			sb.append(memberRoute.getDepth()).append(" ").append(memberRoute.getRelationId()).append(" ")
 					.append(memberRoute.getMembers().size()).append("\n");
 		return sb.toString();
+	}
+
+	private String readTree(long relationId) throws Exception {
+		Resource resource = new ClassPathResource("/overpass/tree-" + relationId + ".xml",
+				ClassLoader.getSystemClassLoader());
+		return new String(FileCopyUtils.copyToByteArray(resource.getInputStream()), "UTF-8");
 	}
 
 	private RelationLoadException loadForException(long relationId) {
@@ -106,5 +115,23 @@ public class RouteRelationLoaderServiceTest extends TestBase {
 						+ "generator=\"Overpass API\">\n<remark> runtime error: Query timed out </remark>\n</osm>\n",
 						new HttpHeaders()));
 		assertEquals("overpass.unavailable", loadForException(TestUtils.RELATION_2206001_RHONE_SKATE).getErrorCode());
+	}
+
+	@Test
+	public void testOverpassOutdatedMemberRoute() throws Exception {
+		String tree = readTree(TestUtils.RELATION_2206001_RHONE_SKATE).replace(
+				"<relation id=\"1837059\" version=\"57\"", "<relation id=\"1837059\" version=\"56\"");
+		TestUtils.prepareRestTemplateForRouteRelation(restTemplate, TestUtils.RELATION_2206001_RHONE_SKATE,
+				ResponseCreators.withResponse(tree, new HttpHeaders()));
+		assertEquals("overpass.outdated", loadForException(TestUtils.RELATION_2206001_RHONE_SKATE).getErrorCode());
+	}
+
+	@Test
+	public void testOverpassMissingRelation() throws Exception {
+		String tree = readTree(TestUtils.RELATION_2206001_RHONE_SKATE).replaceAll(
+				"(?s)<relation id=\"2206001\".*?</relation>", "");
+		TestUtils.prepareRestTemplateForRouteRelation(restTemplate, TestUtils.RELATION_2206001_RHONE_SKATE,
+				ResponseCreators.withResponse(tree, new HttpHeaders()));
+		assertEquals("overpass.outdated", loadForException(TestUtils.RELATION_2206001_RHONE_SKATE).getErrorCode());
 	}
 }

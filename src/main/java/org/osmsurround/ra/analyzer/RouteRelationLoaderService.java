@@ -23,6 +23,8 @@ import org.osmtools.ra.context.RelationLoaderService;
 import org.osmtools.ra.converter.OsmSchemaConverterService;
 import org.osmtools.ra.data.Member;
 import org.osmtools.ra.data.Relation;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.cache.annotation.Cacheable;
@@ -43,6 +45,7 @@ public class RouteRelationLoaderService extends RelationLoaderService {
 	private static final Charset UTF_8 = Charset.forName("UTF-8");
 	private static final Set<String> ROUTE_TYPES = new HashSet<String>(Arrays.asList("route", "superroute"));
 
+	private Logger log = LoggerFactory.getLogger(getClass());
 	@Autowired
 	private RestOperations restOperations;
 	@Autowired
@@ -61,7 +64,26 @@ public class RouteRelationLoaderService extends RelationLoaderService {
 		Map<Long, OsmRelation> osmRelations = mapRelations(osm);
 		if (!isRoute(osmRelations.get(relationId)) || getMemberRoutes(osmRelations, relationId).isEmpty())
 			return findRelation(converterService.convert(osm), relationId);
-		return createRouteRelation(loadTree(relationId), relationId);
+		Osm tree = loadTree(relationId);
+		checkVersions(osmRelations, mapRelations(tree), relationId);
+		return createRouteRelation(tree, relationId);
+	}
+
+	private void checkVersions(Map<Long, OsmRelation> osmRelations, Map<Long, OsmRelation> treeRelations,
+			long relationId) {
+		List<Long> relationIds = new ArrayList<Long>();
+		relationIds.add(relationId);
+		for (OsmMember osmMember : getMemberRoutes(osmRelations, relationId))
+			relationIds.add(osmMember.getRef().longValue());
+		for (Long id : relationIds) {
+			OsmRelation treeRelation = treeRelations.get(id);
+			if (treeRelation == null || !osmRelations.get(id).getVersion().equals(treeRelation.getVersion())) {
+				log.info("Overpass is outdated for relation {} in relation {}: OSM API version {}, Overpass version {}",
+						new Object[] { id, relationId, osmRelations.get(id).getVersion(),
+								treeRelation == null ? "missing" : treeRelation.getVersion() });
+				throw new RelationLoadException("overpass.outdated", null);
+			}
+		}
 	}
 
 	private Osm loadFull(long relationId) {
@@ -102,8 +124,6 @@ public class RouteRelationLoaderService extends RelationLoaderService {
 		Map<Long, Relation> relations = new HashMap<Long, Relation>();
 		for (Relation relation : converterService.convert(osm))
 			relations.put(relation.getRelationId(), relation);
-		if (!relations.containsKey(relationId))
-			throw new RelationLoadException("overpass.unavailable", null);
 		return new RouteRelationBuilder(mapRelations(osm), relations, relationId).routeRelation;
 	}
 

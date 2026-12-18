@@ -12,7 +12,7 @@ import org.junit.Test;
 public class MessagesTest {
 
 	private static final String[] ERROR_CODES = { "relation.gone", "relation.not.found", "osm.api.busy",
-			"osm.api.unavailable", "osm.api.error", "overpass.unavailable" };
+			"osm.api.unavailable", "osm.api.error", "overpass.unavailable", "overpass.outdated" };
 
 	private void assertMessages(String fileName) throws Exception {
 		Properties properties = new Properties();
