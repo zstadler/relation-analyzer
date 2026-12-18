@@ -1,0 +1,292 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (1874405 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="2260746779" visible="true" version="2" changeset="173862411" timestamp="2025-10-28T01:37:00Z" user="Pan" uid="134112" lat="46.1214310" lon="7.0843451"/>
+ <node id="2260746781" visible="true" version="3" changeset="144443271" timestamp="2023-11-25T14:48:33Z" user="WaWei" uid="9940746" lat="46.1217811" lon="7.0846940"/>
+ <node id="2260746783" visible="true" version="2" changeset="15705568" timestamp="2013-04-12T20:00:17Z" user="Tempus" uid="254549" lat="46.1222836" lon="7.0852006"/>
+ <node id="2260746785" visible="true" version="2" changeset="144443271" timestamp="2023-11-25T14:48:33Z" user="WaWei" uid="9940746" lat="46.1225917" lon="7.0855251"/>
+ <node id="2260746787" visible="true" version="2" changeset="112915884" timestamp="2021-10-24T17:53:50Z" user="BBMaper" uid="384661" lat="46.1231323" lon="7.0861418"/>
+ <node id="2260746789" visible="true" version="2" changeset="112915884" timestamp="2021-10-24T17:53:50Z" user="BBMaper" uid="384661" lat="46.1231823" lon="7.0861899"/>
+ <node id="2260746793" visible="true" version="3" changeset="144443090" timestamp="2023-11-25T14:42:16Z" user="WaWei" uid="9940746" lat="46.1233940" lon="7.0863419"/>
+ <node id="2260746797" visible="true" version="2" changeset="112915884" timestamp="2021-10-24T17:53:50Z" user="BBMaper" uid="384661" lat="46.1234998" lon="7.0863766"/>
+ <node id="2260746799" visible="true" version="2" changeset="112915884" timestamp="2021-10-24T17:53:50Z" user="BBMaper" uid="384661" lat="46.1236376" lon="7.0863935"/>
+ <node id="2260746801" visible="true" version="2" changeset="112915884" timestamp="2021-10-24T17:53:50Z" user="BBMaper" uid="384661" lat="46.1237301" lon="7.0863818"/>
+ <node id="2260746803" visible="true" version="2" changeset="112915884" timestamp="2021-10-24T17:53:50Z" user="BBMaper" uid="384661" lat="46.1243498" lon="7.0862825"/>
+ <node id="2260746805" visible="true" version="3" changeset="144443090" timestamp="2023-11-25T14:42:16Z" user="WaWei" uid="9940746" lat="46.1245476" lon="7.0862111"/>
+ <node id="6543522085" visible="true" version="1" changeset="71195907" timestamp="2019-06-12T21:36:54Z" user="keigan160" uid="2028552" lat="46.1247215" lon="7.0860721"/>
+ <node id="6543522086" visible="true" version="1" changeset="71195907" timestamp="2019-06-12T21:36:54Z" user="keigan160" uid="2028552" lat="46.1247646" lon="7.0859699"/>
+ <node id="6543522087" visible="true" version="1" changeset="71195907" timestamp="2019-06-12T21:36:54Z" user="keigan160" uid="2028552" lat="46.1247966" lon="7.0858303"/>
+ <node id="6543522088" visible="true" version="1" changeset="71195907" timestamp="2019-06-12T21:36:54Z" user="keigan160" uid="2028552" lat="46.1247893" lon="7.0858971"/>
+ <node id="6543522089" visible="true" version="1" changeset="71195907" timestamp="2019-06-12T21:36:54Z" user="keigan160" uid="2028552" lat="46.1247878" lon="7.0857652"/>
+ <node id="6543522092" visible="true" version="2" changeset="112915884" timestamp="2021-10-24T17:53:50Z" user="BBMaper" uid="384661" lat="46.1244882" lon="7.0862353"/>
+ <node id="6543532895" visible="true" version="3" changeset="132477600" timestamp="2023-02-13T08:28:30Z" user="nurdafur" uid="3172019" lat="46.1247373" lon="7.0856953"/>
+ <node id="9197988852" visible="true" version="1" changeset="112915884" timestamp="2021-10-24T17:53:50Z" user="BBMaper" uid="384661" lat="46.1246642" lon="7.0861309"/>
+ <node id="9197988853" visible="true" version="1" changeset="112915884" timestamp="2021-10-24T17:53:50Z" user="BBMaper" uid="384661" lat="46.1244418" lon="7.0862534"/>
+ <node id="9197988854" visible="true" version="1" changeset="112915884" timestamp="2021-10-24T17:53:50Z" user="BBMaper" uid="384661" lat="46.1241283" lon="7.0863192"/>
+ <node id="9197988855" visible="true" version="1" changeset="112915884" timestamp="2021-10-24T17:53:50Z" user="BBMaper" uid="384661" lat="46.1239234" lon="7.0863519"/>
+ <node id="9197988856" visible="true" version="1" changeset="112915884" timestamp="2021-10-24T17:53:50Z" user="BBMaper" uid="384661" lat="46.1235616" lon="7.0863878"/>
+ <node id="9197988858" visible="true" version="1" changeset="112915884" timestamp="2021-10-24T17:53:50Z" user="BBMaper" uid="384661" lat="46.1232600" lon="7.0862580"/>
+ <node id="9197988859" visible="true" version="1" changeset="112915884" timestamp="2021-10-24T17:53:50Z" user="BBMaper" uid="384661" lat="46.1228540" lon="7.0858332"/>
+ <node id="9197988875" visible="true" version="2" changeset="144443271" timestamp="2023-11-25T14:48:33Z" user="WaWei" uid="9940746" lat="46.1214895" lon="7.0844040"/>
+ <way id="216682533" visible="true" version="9" changeset="132477600" timestamp="2023-02-13T08:28:30Z" user="nurdafur" uid="3172019">
+  <nd ref="2260746805"/>
+  <nd ref="9197988852"/>
+  <nd ref="6543522085"/>
+  <nd ref="6543522086"/>
+  <nd ref="6543522088"/>
+  <nd ref="6543522087"/>
+  <nd ref="6543522089"/>
+  <nd ref="6543532895"/>
+  <tag k="bicycle" v="designated"/>
+  <tag k="foot" v="designated"/>
+  <tag k="highway" v="path"/>
+  <tag k="horse" v="no"/>
+  <tag k="lit" v="yes"/>
+  <tag k="mapillary" v="2961177597492679"/>
+  <tag k="segregated" v="no"/>
+  <tag k="smoothness" v="good"/>
+  <tag k="surface" v="asphalt"/>
+  <tag k="survey:date" v="2019-08-25"/>
+ </way>
+ <way id="216682534" visible="true" version="10" changeset="144443090" timestamp="2023-11-25T14:42:16Z" user="WaWei" uid="9940746">
+  <nd ref="2260746793"/>
+  <nd ref="2260746797"/>
+  <nd ref="9197988856"/>
+  <nd ref="2260746799"/>
+  <nd ref="2260746801"/>
+  <nd ref="9197988855"/>
+  <nd ref="9197988854"/>
+  <nd ref="2260746803"/>
+  <nd ref="9197988853"/>
+  <nd ref="6543522092"/>
+  <nd ref="2260746805"/>
+  <tag k="bicycle" v="designated"/>
+  <tag k="bridge" v="yes"/>
+  <tag k="foot" v="designated"/>
+  <tag k="highway" v="path"/>
+  <tag k="horse" v="no"/>
+  <tag k="layer" v="1"/>
+  <tag k="lit" v="no"/>
+  <tag k="mapillary" v="329029748565342"/>
+  <tag k="segregated" v="no"/>
+  <tag k="smoothness" v="excellent"/>
+  <tag k="surface" v="asphalt"/>
+  <tag k="survey:date" v="2019-08-15"/>
+ </way>
+ <way id="696770636" visible="true" version="6" changeset="132479779" timestamp="2023-02-13T09:21:27Z" user="nurdafur" uid="3172019">
+  <nd ref="2260746781"/>
+  <nd ref="2260746783"/>
+  <nd ref="2260746785"/>
+  <nd ref="9197988859"/>
+  <nd ref="2260746787"/>
+  <nd ref="2260746789"/>
+  <tag k="bicycle" v="designated"/>
+  <tag k="foot" v="designated"/>
+  <tag k="highway" v="path"/>
+  <tag k="lit" v="no"/>
+  <tag k="segregated" v="no"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="696773019" visible="true" version="5" changeset="126960894" timestamp="2022-10-03T21:51:01Z" user="kmpoppe (@ Mapillary Update)" uid="14309561">
+  <nd ref="2260746789"/>
+  <nd ref="9197988858"/>
+  <nd ref="2260746793"/>
+  <tag k="highway" v="cycleway"/>
+  <tag k="lit" v="no"/>
+  <tag k="mapillary" v="4148865311837145"/>
+  <tag k="smoothness" v="excellent"/>
+  <tag k="source" v="Bing"/>
+  <tag k="surface" v="asphalt"/>
+  <tag k="survey:date" v="2019-08-15"/>
+ </way>
+ <way id="989067546" visible="true" version="3" changeset="132479779" timestamp="2023-02-13T09:21:27Z" user="nurdafur" uid="3172019">
+  <nd ref="9197988875"/>
+  <nd ref="2260746781"/>
+  <tag k="bicycle" v="designated"/>
+  <tag k="bridge" v="yes"/>
+  <tag k="foot" v="designated"/>
+  <tag k="highway" v="path"/>
+  <tag k="layer" v="1"/>
+  <tag k="lit" v="no"/>
+  <tag k="segregated" v="no"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="996109980" visible="true" version="2" changeset="132479779" timestamp="2023-02-13T09:21:27Z" user="nurdafur" uid="3172019">
+  <nd ref="2260746779"/>
+  <nd ref="9197988875"/>
+  <tag k="bicycle" v="designated"/>
+  <tag k="foot" v="designated"/>
+  <tag k="highway" v="path"/>
+  <tag k="lit" v="no"/>
+  <tag k="segregated" v="no"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <relation id="1813327" visible="true" version="11" changeset="127233713" timestamp="2022-10-09T07:14:54Z" user="SimonPoole" uid="92387">
+  <member type="way" ref="44527816" role=""/>
+  <member type="way" ref="1102280657" role=""/>
+  <member type="way" ref="79381370" role=""/>
+  <member type="way" ref="938849675" role=""/>
+  <member type="way" ref="302971210" role=""/>
+  <member type="way" ref="35360994" role=""/>
+  <member type="way" ref="44527078" role=""/>
+  <member type="way" ref="614293130" role=""/>
+  <member type="way" ref="614293131" role=""/>
+  <member type="way" ref="614506982" role=""/>
+  <member type="way" ref="79381347" role=""/>
+  <member type="way" ref="79381341" role=""/>
+  <member type="way" ref="88807270" role=""/>
+  <member type="way" ref="920167770" role=""/>
+  <member type="way" ref="88807274" role=""/>
+  <member type="way" ref="25071438" role=""/>
+  <tag k="name" v="national 2, Rhone Skate - Etappe 3 (Aigle - Vevey)"/>
+  <tag k="network" v="national"/>
+  <tag k="ref" v="2"/>
+  <tag k="route" v="inline_skates"/>
+  <tag k="type" v="route"/>
+ </relation>
+ <relation id="1837059" visible="true" version="57" changeset="164794398" timestamp="2025-04-11T02:39:38Z" user="Pan" uid="134112">
+  <member type="way" ref="77512440" role=""/>
+  <member type="way" ref="136381912" role=""/>
+  <member type="way" ref="77512434" role=""/>
+  <member type="way" ref="77512471" role=""/>
+  <member type="way" ref="144917670" role=""/>
+  <member type="way" ref="704654455" role=""/>
+  <member type="way" ref="1376636322" role=""/>
+  <member type="way" ref="144917678" role=""/>
+  <member type="way" ref="1229233778" role=""/>
+  <member type="way" ref="321503343" role=""/>
+  <member type="way" ref="77512441" role=""/>
+  <member type="way" ref="1376629911" role=""/>
+  <member type="way" ref="1376629912" role=""/>
+  <member type="way" ref="77512461" role=""/>
+  <member type="way" ref="77512435" role=""/>
+  <member type="way" ref="136381916" role=""/>
+  <member type="way" ref="77512442" role=""/>
+  <member type="way" ref="77512468" role=""/>
+  <member type="way" ref="245584491" role=""/>
+  <member type="way" ref="1340523319" role=""/>
+  <member type="way" ref="77512439" role=""/>
+  <member type="way" ref="1340523318" role=""/>
+  <member type="way" ref="58490726" role=""/>
+  <member type="way" ref="1376628888" role=""/>
+  <member type="way" ref="1376628889" role=""/>
+  <member type="way" ref="1376628890" role=""/>
+  <member type="way" ref="134986413" role=""/>
+  <member type="way" ref="73150513" role=""/>
+  <member type="way" ref="1280011178" role=""/>
+  <member type="way" ref="1065438250" role=""/>
+  <member type="way" ref="26470517" role=""/>
+  <member type="way" ref="26532590" role=""/>
+  <member type="way" ref="711557540" role=""/>
+  <member type="way" ref="711557538" role=""/>
+  <member type="way" ref="711557544" role=""/>
+  <member type="way" ref="711557545" role=""/>
+  <member type="way" ref="331305711" role=""/>
+  <member type="way" ref="958305170" role=""/>
+  <member type="way" ref="1317337588" role=""/>
+  <member type="way" ref="26424683" role=""/>
+  <member type="way" ref="368757226" role=""/>
+  <member type="way" ref="1317307597" role=""/>
+  <member type="way" ref="26526418" role=""/>
+  <member type="way" ref="58490741" role=""/>
+  <member type="way" ref="245584490" role=""/>
+  <member type="way" ref="134986412" role=""/>
+  <member type="way" ref="134986423" role=""/>
+  <member type="way" ref="58490751" role=""/>
+  <member type="way" ref="77512477" role=""/>
+  <member type="way" ref="77512479" role=""/>
+  <member type="way" ref="77512423" role=""/>
+  <member type="way" ref="696770637" role=""/>
+  <member type="way" ref="1226717819" role=""/>
+  <member type="way" ref="696771275" role=""/>
+  <member type="way" ref="77512458" role=""/>
+  <member type="way" ref="77512470" role=""/>
+  <member type="way" ref="1146524408" role=""/>
+  <member type="way" ref="1013751908" role=""/>
+  <member type="way" ref="1013751911" role=""/>
+  <member type="way" ref="1146436352" role=""/>
+  <member type="way" ref="1060291491" role=""/>
+  <member type="way" ref="1146436353" role=""/>
+  <member type="way" ref="138068611" role=""/>
+  <member type="way" ref="1364900556" role=""/>
+  <member type="way" ref="1364900558" role=""/>
+  <member type="way" ref="1292817324" role=""/>
+  <member type="way" ref="1292817322" role=""/>
+  <member type="way" ref="318310755" role=""/>
+  <member type="way" ref="1137897340" role=""/>
+  <member type="way" ref="77512464" role=""/>
+  <member type="way" ref="1137181245" role=""/>
+  <member type="way" ref="318310756" role=""/>
+  <member type="way" ref="1137181250" role=""/>
+  <member type="way" ref="47733731" role=""/>
+  <member type="way" ref="1060291490" role=""/>
+  <member type="way" ref="1137991433" role=""/>
+  <member type="way" ref="1146524410" role=""/>
+  <member type="way" ref="58490757" role=""/>
+  <member type="way" ref="1146524409" role=""/>
+  <member type="way" ref="318311092" role=""/>
+  <member type="way" ref="1062634570" role=""/>
+  <member type="way" ref="77512406" role=""/>
+  <member type="way" ref="77512451" role=""/>
+  <member type="way" ref="77512456" role=""/>
+  <member type="way" ref="77512446" role=""/>
+  <member type="way" ref="1146545459" role=""/>
+  <member type="way" ref="1146545458" role=""/>
+  <member type="way" ref="47659188" role=""/>
+  <member type="way" ref="77512410" role=""/>
+  <member type="way" ref="1146545464" role=""/>
+  <member type="way" ref="58490749" role=""/>
+  <member type="way" ref="58490747" role=""/>
+  <member type="way" ref="156011170" role=""/>
+  <member type="way" ref="58490756" role=""/>
+  <member type="way" ref="58490732" role=""/>
+  <member type="way" ref="257595220" role=""/>
+  <member type="way" ref="257595221" role=""/>
+  <member type="way" ref="257595219" role=""/>
+  <member type="way" ref="1202822603" role=""/>
+  <member type="way" ref="1146720530" role=""/>
+  <member type="way" ref="454591308" role=""/>
+  <member type="way" ref="58490764" role=""/>
+  <member type="way" ref="1202822602" role=""/>
+  <member type="way" ref="77498938" role=""/>
+  <member type="way" ref="77498939" role=""/>
+  <member type="way" ref="58490755" role=""/>
+  <member type="way" ref="155124797" role=""/>
+  <member type="way" ref="155124912" role=""/>
+  <member type="way" ref="1283549290" role=""/>
+  <member type="way" ref="156000809" role=""/>
+  <member type="way" ref="1008197565" role=""/>
+  <member type="way" ref="283979978" role=""/>
+  <member type="way" ref="283979976" role=""/>
+  <member type="way" ref="156001050" role=""/>
+  <member type="way" ref="1146808598" role=""/>
+  <member type="way" ref="1317307593" role=""/>
+  <member type="way" ref="210156281" role=""/>
+  <member type="way" ref="770080995" role=""/>
+  <member type="way" ref="760892786" role=""/>
+  <member type="way" ref="320587452" role=""/>
+  <member type="way" ref="58490725" role=""/>
+  <tag k="name" v="Rhône Skate : Ėtape 2 (Martigny–Aigle)"/>
+  <tag k="network" v="national"/>
+  <tag k="operator" v="Skatingland Schweiz"/>
+  <tag k="ref" v="2"/>
+  <tag k="route" v="inline_skates"/>
+  <tag k="source" v="Skatingland Schweiz"/>
+  <tag k="type" v="route"/>
+  <tag k="url" v="http://www.skatingland.ch/"/>
+ </relation>
+ <relation id="2206001" visible="true" version="9" changeset="132477600" timestamp="2023-02-13T08:28:30Z" user="nurdafur" uid="3172019">
+  <member type="way" ref="216682533" role=""/>
+  <member type="way" ref="216682534" role=""/>
+  <member type="way" ref="696773019" role=""/>
+  <member type="way" ref="696770636" role=""/>
+  <member type="way" ref="996109980" role=""/>
+  <member type="way" ref="989067546" role=""/>
+  <member type="relation" ref="1837059" role=""/>
+  <member type="relation" ref="1813327" role=""/>
+  <tag k="name" v="Rhône Skate (Sierre-Vevey)"/>
+  <tag k="network" v="national"/>
+  <tag k="ref" v="2"/>
+  <tag k="route" v="inline_skates"/>
+  <tag k="type" v="superroute"/>
+ </relation>
+</osm>

@@ -25,6 +25,7 @@ public class NodeDistance {
 	private Node node;
 	@NumberFormat(pattern = "#.##0,00")
 	private double distance;
+	private GapLabel gap;
 
 	public NodeDistance(Node node, double distance) {
 		this.node = node;
@@ -37,6 +38,14 @@ public class NodeDistance {
 
 	public double getDistance() {
 		return distance;
+	}
+
+	public GapLabel getGap() {
+		return gap;
+	}
+
+	void setGap(GapLabel gap) {
+		this.gap = gap;
 	}
 
 }

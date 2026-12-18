@@ -1,5 +1,7 @@
 package org.osmsurround.ra.report.juror;
 
+import java.util.Map;
+
 import org.osmsurround.ra.report.Rating;
 import org.osmsurround.ra.report.RelationRating;
 import org.osmtools.ra.context.AnalyzerContext;
@@ -10,6 +12,11 @@ public class RouteRatingJuror extends AbstractRatingJuror {
 
 	public RouteRatingJuror() {
 		super("route");
+	}
+
+	@Override
+	public boolean canRate(String type, Map<String, String> tags) {
+		return super.canRate(type, tags) || "superroute".equals(type);
 	}
 
 	@Override
