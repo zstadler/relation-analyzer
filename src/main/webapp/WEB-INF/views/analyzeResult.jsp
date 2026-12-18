@@ -147,7 +147,7 @@
 <div class="closest-nodes">
 <spring:message code="label.closest.nodes"/>:
 <c:forEach items="${endNode.distances}" var="distanceNode">
-<osm:node>${distanceNode.node.id}</osm:node>&nbsp;[<osm:editLinks node1="${endNode.node}" node2="${distanceNode.node}"/>]&nbsp;(<fmt:formatNumber pattern="#,##0.000">${distanceNode.distance}</fmt:formatNumber>)<c:if test="${not empty distanceNode.gap}">&nbsp;<span class="muted"><c:choose><c:when test="${distanceNode.gap.inside}"><spring:message code="label.gap.inside"/> <ra:memberPath path="${distanceNode.gap.first}"/></c:when><c:otherwise><spring:message code="label.gap.between"/> <ra:memberPath path="${distanceNode.gap.first}"/> <spring:message code="label.gap.and"/> <ra:memberPath path="${distanceNode.gap.second}"/></c:otherwise></c:choose></span></c:if>
+<div><osm:node>${distanceNode.node.id}</osm:node>&nbsp;[<osm:editLinks node1="${endNode.node}" node2="${distanceNode.node}"/>]&nbsp;(<fmt:formatNumber pattern="#,##0.000">${distanceNode.distance}</fmt:formatNumber>)<c:if test="${not empty distanceNode.gap}">&nbsp;<span class="muted"><c:choose><c:when test="${distanceNode.gap.inside}"><spring:message code="label.gap.inside"/> <ra:memberPath path="${distanceNode.gap.first}"/></c:when><c:otherwise><spring:message code="label.gap.between"/> <ra:memberPath path="${distanceNode.gap.first}"/> <spring:message code="label.gap.and"/> <ra:memberPath path="${distanceNode.gap.second}"/></c:otherwise></c:choose></span></c:if></div>
 </c:forEach>
 </div>
 
