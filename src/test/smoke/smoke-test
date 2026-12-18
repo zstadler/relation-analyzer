@@ -13,6 +13,7 @@ Options:
 """
 import html
 import importlib
+import json
 import re
 import site
 import subprocess
@@ -136,6 +137,8 @@ class SmokeTest:
     self.check(18, "super route members", "Member routes" in superroute and members >= 2 and "Internal error" not in superroute, "%d member routes" % members)
     self.check(18, "member links", 'href="#graph-' in superroute and 'href="#member-' in superroute, "")
     self.check(18, "German member routes", "Mitgliedsrouten" in self.analyze("2206001", "de"), "")
+    report = json.loads(self.get("analyzeRelation/json", {"relationId": "2206001"})[1])
+    self.check(18, "super route JSON", len(report.get("memberRoutes") or []) >= 2, "%d member routes" % len(report.get("memberRoutes") or []))
 
   def run_unavailable(self):
     """Check the message shown when the Overpass server cannot be reached."""

@@ -4,8 +4,9 @@ import java.io.Serializable;
 import java.util.ArrayList;
 import java.util.List;
 
-import org.codehaus.jackson.annotate.JsonIgnore;
 import org.osmtools.ra.data.Member;
+
+import com.fasterxml.jackson.annotation.JsonIgnore;
 
 public class MemberRoute implements Serializable {
 

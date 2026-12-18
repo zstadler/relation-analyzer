@@ -122,8 +122,8 @@ public class AnalyzeRelationControllerTest extends TestBase {
 		AnalyzeRelationModel analyzeRelationModel = createModel();
 		analyzeRelationModel.setRelationId(TestUtils.RELATION_14102853_CONTEMPLATIO);
 		TestUtils.prepareRestTemplateForRouteRelation(restTemplate, TestUtils.RELATION_14102853_CONTEMPLATIO);
-		String json = new ObjectMapper().writeValueAsString(analyzeRelationController.getJson(analyzeRelationModel,
-				null));
+		String json = new com.fasterxml.jackson.databind.ObjectMapper().writeValueAsString(
+				analyzeRelationController.getJson(analyzeRelationModel, null));
 		assertTrue(json.contains("\"memberRoutes\":[{\"memberRoute\":{\"relationId\":14102852,"));
 		assertTrue(json.contains("\"gap\":{\"inside\":true,"));
 	}

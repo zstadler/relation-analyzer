@@ -26,6 +26,7 @@ import java.util.List;
 import java.util.Map;
 import java.util.Map.Entry;
 import java.util.Set;
+import java.util.SortedSet;
 import java.util.TreeSet;
 
 import org.codehaus.jackson.map.ObjectMapper;
@@ -165,85 +166,69 @@ public class ReportService {
 	private void initMemberRoutes(Report report, AnalyzerContext analyzerContext) {
 
 		RouteRelation relation = (RouteRelation) analyzerContext.getRelation();
+		List<AggregatedSegment> aggregatedSegments = analyzerContext.getAggregatedSegments();
+		Map<ConnectableSegment, Member> segmentMembers = mapSegmentMembers(analyzerContext);
+		Map<Long, Integer> wayGraphs = mapWayGraphs(aggregatedSegments, segmentMembers);
 		Map<MemberRoute, MemberRouteReport> memberRoutes = new LinkedHashMap<MemberRoute, MemberRouteReport>();
 		for (MemberRoute memberRoute : relation.getMemberRoutes())
-			memberRoutes.put(memberRoute, createMemberRouteReport(memberRoute, memberRoutes.size() + 1));
-		Map<ConnectableSegment, MemberRoute> segmentOwners = mapSegmentOwners(analyzerContext, relation);
-		addGraphs(memberRoutes, analyzerContext.getAggregatedSegments(), segmentOwners);
-		copyRepeatedGraphs(memberRoutes);
-		labelEndNodes(report.getReportItems(), memberRoutes, analyzerContext.getAggregatedSegments(), segmentOwners);
+			memberRoutes.put(memberRoute, createMemberRouteReport(memberRoute, memberRoutes.size() + 1, wayGraphs));
+		labelEndNodes(report.getReportItems(), memberRoutes, relation, aggregatedSegments, segmentMembers);
 		report.setMemberRoutes(new ArrayList<MemberRouteReport>(memberRoutes.values()));
 	}
 
-	private MemberRouteReport createMemberRouteReport(MemberRoute memberRoute, int index) {
+	private MemberRouteReport createMemberRouteReport(MemberRoute memberRoute, int index,
+			Map<Long, Integer> wayGraphs) {
 
 		List<ConnectableSegment> segments = new ArrayList<ConnectableSegment>();
 		double length = 0;
+		SortedSet<Integer> graphs = new TreeSet<Integer>();
 		for (Member member : memberRoute.getMembers()) {
 			if (RouteMemberFilter.isRouteMember(member)) {
 				ConnectableSegment segment = segmentFactory.createSegment(member);
 				segments.add(segment);
 				length += segment.getLength();
+				if (wayGraphs.containsKey(member.getWay().getId()))
+					graphs.add(wayGraphs.get(member.getWay().getId()) + 1);
 			}
 		}
 		int pieces = aggregationService.aggregateSegments(segments).size();
 		Rating rating = pieces == 0 ? Rating.UNKNOWN : pieces == 1 ? Rating.OK : Rating.DISCONNECTED;
-		return new MemberRouteReport(memberRoute, index, length, rating);
+		return new MemberRouteReport(memberRoute, index, length, rating, graphs);
 	}
 
-	private Map<ConnectableSegment, MemberRoute> mapSegmentOwners(AnalyzerContext analyzerContext,
-			RouteRelation relation) {
+	private Map<ConnectableSegment, Member> mapSegmentMembers(AnalyzerContext analyzerContext) {
 
-		Map<ConnectableSegment, MemberRoute> segmentOwners = new IdentityHashMap<ConnectableSegment, MemberRoute>();
+		Map<ConnectableSegment, Member> segmentMembers = new IdentityHashMap<ConnectableSegment, Member>();
 		Iterator<ConnectableSegment> segments = analyzerContext.getSegments().iterator();
-		for (Member member : relation.getMembers()) {
+		for (Member member : analyzerContext.getRelation().getMembers()) {
 			if (RouteMemberFilter.isRouteMember(member))
-				segmentOwners.put(segments.next(), relation.getOwner(member.getWay()));
+				segmentMembers.put(segments.next(), member);
 		}
-		return segmentOwners;
+		return segmentMembers;
 	}
 
-	private void addGraphs(Map<MemberRoute, MemberRouteReport> memberRoutes,
-			List<AggregatedSegment> aggregatedSegments, Map<ConnectableSegment, MemberRoute> segmentOwners) {
+	private Map<Long, Integer> mapWayGraphs(List<AggregatedSegment> aggregatedSegments,
+			Map<ConnectableSegment, Member> segmentMembers) {
 
+		Map<Long, Integer> wayGraphs = new HashMap<Long, Integer>();
 		for (int graph = 0; graph < aggregatedSegments.size(); graph++) {
-			for (ConnectableSegment segment : aggregatedSegments.get(graph).getSegments()) {
-				MemberRoute owner = segmentOwners.get(segment);
-				if (owner != null) {
-					for (MemberRoute memberRoute : owner.getPath())
-						memberRoutes.get(memberRoute).getGraphs().add(graph + 1);
-				}
-			}
+			for (ConnectableSegment segment : aggregatedSegments.get(graph).getSegments())
+				wayGraphs.put(segmentMembers.get(segment).getWay().getId(), graph);
 		}
-	}
-
-	private void copyRepeatedGraphs(Map<MemberRoute, MemberRouteReport> memberRoutes) {
-
-		Map<Long, MemberRouteReport> firstReports = new HashMap<Long, MemberRouteReport>();
-		for (MemberRouteReport memberRouteReport : memberRoutes.values()) {
-			MemberRoute memberRoute = memberRouteReport.getMemberRoute();
-			if (memberRoute.isDirectWays())
-				continue;
-			if (firstReports.containsKey(memberRoute.getRelationId())) {
-				memberRouteReport.setGraphs(firstReports.get(memberRoute.getRelationId()).getGraphs());
-				for (MemberRoute ancestor : memberRoute.getPath().subList(0, memberRoute.getDepth() - 1))
-					memberRoutes.get(ancestor).getGraphs().addAll(memberRouteReport.getGraphs());
-			}
-			else
-				firstReports.put(memberRoute.getRelationId(), memberRouteReport);
-		}
+		return wayGraphs;
 	}
 
 	private void labelEndNodes(List<ReportItem> reportItems, Map<MemberRoute, MemberRouteReport> memberRoutes,
-			List<AggregatedSegment> aggregatedSegments, Map<ConnectableSegment, MemberRoute> segmentOwners) {
+			RouteRelation relation, List<AggregatedSegment> aggregatedSegments,
+			Map<ConnectableSegment, Member> segmentMembers) {
 
 		Map<Node, Integer> endNodeGraphs = new HashMap<Node, Integer>();
 		Map<Node, MemberRoute> endNodeOwners = new HashMap<Node, MemberRoute>();
 		for (int graph = 0; graph < reportItems.size(); graph++) {
 			for (EndNodeDistances endNode : reportItems.get(graph).getEndNodeDistances()) {
 				endNodeGraphs.put(endNode.getNode(), graph);
-				endNodeOwners.put(endNode.getNode(), findOwner(aggregatedSegments.get(graph), segmentOwners,
-						endNode.getNode()));
+				endNodeOwners.put(endNode.getNode(), findOwner(relation, aggregatedSegments.get(graph),
+						segmentMembers, endNode.getNode()));
 			}
 		}
 		for (int graph = 0; graph < reportItems.size(); graph++) {
@@ -261,12 +246,12 @@ public class ReportService {
 		}
 	}
 
-	private MemberRoute findOwner(AggregatedSegment aggregatedSegment,
-			Map<ConnectableSegment, MemberRoute> segmentOwners, Node node) {
+	private MemberRoute findOwner(RouteRelation relation, AggregatedSegment aggregatedSegment,
+			Map<ConnectableSegment, Member> segmentMembers, Node node) {
 
 		for (ConnectableSegment segment : aggregatedSegment.getSegments()) {
 			if (segment.containsNodes(node))
-				return segmentOwners.get(segment);
+				return relation.getOwner(segmentMembers.get(segment).getWay());
 		}
 		return null;
 	}

@@ -1,7 +1,6 @@
 package org.osmsurround.ra.report;
 
 import java.util.SortedSet;
-import java.util.TreeSet;
 
 import org.osmsurround.ra.analyzer.MemberRoute;
 
@@ -11,13 +10,15 @@ public class MemberRouteReport {
 	private int index;
 	private double length;
 	private Rating rating;
-	private SortedSet<Integer> graphs = new TreeSet<Integer>();
+	private SortedSet<Integer> graphs;
 
-	public MemberRouteReport(MemberRoute memberRoute, int index, double length, Rating rating) {
+	public MemberRouteReport(MemberRoute memberRoute, int index, double length, Rating rating,
+			SortedSet<Integer> graphs) {
 		this.memberRoute = memberRoute;
 		this.index = index;
 		this.length = length;
 		this.rating = rating;
+		this.graphs = graphs;
 	}
 
 	public MemberRoute getMemberRoute() {
@@ -38,10 +39,6 @@ public class MemberRouteReport {
 
 	public SortedSet<Integer> getGraphs() {
 		return graphs;
-	}
-
-	void setGraphs(SortedSet<Integer> graphs) {
-		this.graphs = graphs;
 	}
 
 	public boolean isBridged() {
