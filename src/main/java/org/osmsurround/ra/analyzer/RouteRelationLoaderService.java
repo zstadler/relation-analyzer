@@ -99,61 +99,22 @@ public class RouteRelationLoaderService extends RelationLoaderService {
 	}
 
 	private RouteRelation createRouteRelation(Osm osm, long relationId) {
-		Map<Long, OsmRelation> osmRelations = mapRelations(osm);
 		Map<Long, Relation> relations = new HashMap<Long, Relation>();
 		for (Relation relation : converterService.convert(osm))
 			relations.put(relation.getRelationId(), relation);
 		if (!relations.containsKey(relationId))
 			throw new RelationLoadException("overpass.unavailable", null);
-		RouteRelation routeRelation = new RouteRelation(relations.get(relationId));
-		Set<Long> visited = new HashSet<Long>();
-		visited.add(relationId);
-		addMembers(routeRelation, osmRelations, relations, relationId, Collections.<MemberRoute> emptyList(), null,
-				visited, new HashMap<Long, MemberRoute>());
-		return routeRelation;
+		return new RouteRelationBuilder(mapRelations(osm), relations, relationId).routeRelation;
 	}
 
-	private List<Member> addMembers(RouteRelation routeRelation, Map<Long, OsmRelation> osmRelations,
-			Map<Long, Relation> relations, long relationId, List<MemberRoute> path, MemberRoute owner,
-			Set<Long> visited, Map<Long, MemberRoute> loaded) {
-		List<Member> ownMembers = relations.get(relationId).getMembers();
-		List<OsmMember> memberRoutes = getMemberRoutes(osmRelations, relationId);
-		if (!ownMembers.isEmpty() && !memberRoutes.isEmpty()) {
-			owner = new MemberRoute(0, null, null, null, path);
-			owner.setMembers(ownMembers);
-			routeRelation.addMemberRoute(owner);
-		}
-		routeRelation.addMembers(ownMembers, owner);
-		List<Member> members = new ArrayList<Member>(ownMembers);
-		for (OsmMember osmMember : memberRoutes) {
-			long memberId = osmMember.getRef().longValue();
-			OsmRelation osmRelation = osmRelations.get(memberId);
-			String name = getTag(osmRelation, "name");
-			MemberRoute memberRoute = new MemberRoute(memberId, name != null ? name : getTag(osmRelation, "ref"),
-					getTag(osmRelation, "type"), osmMember.getRole(), path);
-			routeRelation.addMemberRoute(memberRoute);
-			if (visited.add(memberId)) {
-				loaded.put(memberId, memberRoute);
-				memberRoute.setMembers(addMembers(routeRelation, osmRelations, relations, memberId,
-						memberRoute.getPath(), memberRoute, visited, loaded));
-				members.addAll(memberRoute.getMembers());
-			}
-			else if (loaded.containsKey(memberId)) {
-				memberRoute.setMembers(loaded.get(memberId).getMembers());
-				members.addAll(memberRoute.getMembers());
-			}
-		}
-		return members;
-	}
-
-	private Map<Long, OsmRelation> mapRelations(Osm osm) {
+	private static Map<Long, OsmRelation> mapRelations(Osm osm) {
 		Map<Long, OsmRelation> relations = new HashMap<Long, OsmRelation>();
 		for (OsmRelation osmRelation : osm.getRelation())
 			relations.put(osmRelation.getId().longValue(), osmRelation);
 		return relations;
 	}
 
-	private List<OsmMember> getMemberRoutes(Map<Long, OsmRelation> osmRelations, long relationId) {
+	private static List<OsmMember> getMemberRoutes(Map<Long, OsmRelation> osmRelations, long relationId) {
 		List<OsmMember> memberRoutes = new ArrayList<OsmMember>();
 		OsmRelation osmRelation = osmRelations.get(relationId);
 		if (osmRelation != null) {
@@ -166,15 +127,64 @@ public class RouteRelationLoaderService extends RelationLoaderService {
 		return memberRoutes;
 	}
 
-	private boolean isRoute(OsmRelation osmRelation) {
+	private static boolean isRoute(OsmRelation osmRelation) {
 		return osmRelation != null && ROUTE_TYPES.contains(getTag(osmRelation, "type"));
 	}
 
-	private String getTag(OsmRelation osmRelation, String key) {
+	private static String getTag(OsmRelation osmRelation, String key) {
 		for (OsmTag osmTag : osmRelation.getTag()) {
 			if (key.equals(osmTag.getK()))
 				return osmTag.getV();
 		}
 		return null;
+	}
+
+	private static class RouteRelationBuilder {
+
+		private final Map<Long, OsmRelation> osmRelations;
+		private final Map<Long, Relation> relations;
+		private final RouteRelation routeRelation;
+		private final Set<Long> visited = new HashSet<Long>();
+		private final Map<Long, MemberRoute> firstMemberRoutes = new HashMap<Long, MemberRoute>();
+
+		RouteRelationBuilder(Map<Long, OsmRelation> osmRelations, Map<Long, Relation> relations, long relationId) {
+			this.osmRelations = osmRelations;
+			this.relations = relations;
+			routeRelation = new RouteRelation(relations.get(relationId));
+			visited.add(relationId);
+			addMembers(relationId, Collections.<MemberRoute> emptyList(), null);
+		}
+
+		private List<Member> addMembers(long relationId, List<MemberRoute> path, MemberRoute parent) {
+			List<Member> ownMembers = relations.get(relationId).getMembers();
+			List<OsmMember> memberRoutes = getMemberRoutes(osmRelations, relationId);
+			MemberRoute owner = parent;
+			if (!ownMembers.isEmpty() && !memberRoutes.isEmpty()) {
+				owner = new MemberRoute(0, null, null, null, path);
+				owner.setMembers(ownMembers);
+				routeRelation.addMemberRoute(owner);
+			}
+			routeRelation.addMembers(ownMembers, owner);
+			List<Member> members = new ArrayList<Member>(ownMembers);
+			for (OsmMember osmMember : memberRoutes)
+				members.addAll(addMemberRoute(osmMember, path).getMembers());
+			return members;
+		}
+
+		private MemberRoute addMemberRoute(OsmMember osmMember, List<MemberRoute> path) {
+			long memberId = osmMember.getRef().longValue();
+			OsmRelation osmRelation = osmRelations.get(memberId);
+			String name = getTag(osmRelation, "name");
+			MemberRoute memberRoute = new MemberRoute(memberId, name != null ? name : getTag(osmRelation, "ref"),
+					getTag(osmRelation, "type"), osmMember.getRole(), path);
+			routeRelation.addMemberRoute(memberRoute);
+			if (visited.add(memberId)) {
+				firstMemberRoutes.put(memberId, memberRoute);
+				memberRoute.setMembers(addMembers(memberId, memberRoute.getPath(), memberRoute));
+			}
+			else if (firstMemberRoutes.containsKey(memberId))
+				memberRoute.setMembers(firstMemberRoutes.get(memberId).getMembers());
+			return memberRoute;
+		}
 	}
 }
