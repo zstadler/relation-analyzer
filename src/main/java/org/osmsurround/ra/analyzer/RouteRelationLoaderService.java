@@ -59,7 +59,7 @@ public class RouteRelationLoaderService extends RelationLoaderService {
 	public Relation loadRelation(long relationId) {
 		Osm osm = loadFull(relationId);
 		Map<Long, OsmRelation> osmRelations = mapRelations(osm);
-		if (getMemberRoutes(osmRelations, relationId).isEmpty() || !isRoute(osmRelations.get(relationId)))
+		if (!isRoute(osmRelations.get(relationId)) || getMemberRoutes(osmRelations, relationId).isEmpty())
 			return findRelation(converterService.convert(osm), relationId);
 		return createRouteRelation(loadTree(relationId), relationId);
 	}

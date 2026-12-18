@@ -73,6 +73,16 @@ class SmokeTest:
       print("     Overpass unavailable, retrying in %ds (attempt %d of 4)" % (delay, attempt + 1))
       time.sleep(delay)
 
+  def analyze(self, relation_id, language="en"):
+    """Return the analysis page of a relation, retrying while Overpass is unavailable."""
+    for attempt in range(1, 5):
+      body = self.get("analyzeRelation", {"relationId": relation_id}, language)[1]
+      if not self.retry_unavailable or "Overpass API is not available." not in body or attempt == 4:
+        return body
+      delay = 30 * attempt
+      print("     Overpass unavailable, retrying in %ds (attempt %d of 4)" % (delay, attempt + 1))
+      time.sleep(delay)
+
   def check(self, number, name, condition, detail=""):
     """Print the outcome of one check and remember it if it failed."""
     print(("PASS" if condition else "FAIL") + " %2d %s %s" % (number, name, detail))
@@ -121,6 +131,11 @@ class SmokeTest:
     self.check(17, "analysis", "5504331" in analysis and "Internal error" not in analysis, "")
     export = self.get("exportRelation/gpx", {"relationId": "5504331"})[1]
     self.check(17, "GPX export", "<gpx" in export and "<trkpt" in export, "%d bytes" % len(export))
+    superroute = self.analyze("2206001")
+    members = len(re.findall(r'<tr id="member-\d+">', superroute))
+    self.check(18, "super route members", "Member routes" in superroute and members >= 2 and "Internal error" not in superroute, "%d member routes" % members)
+    self.check(18, "member links", 'href="#graph-' in superroute and 'href="#member-' in superroute, "")
+    self.check(18, "German member routes", "Mitgliedsrouten" in self.analyze("2206001", "de"), "")
 
   def run_unavailable(self):
     """Check the message shown when the Overpass server cannot be reached."""
