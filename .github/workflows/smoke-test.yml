@@ -16,6 +16,7 @@ jobs:
     runs-on: ubuntu-latest
     env:
       OVERPASS_URL: ${{ inputs.overpass_url || 'https://mapeak.com/api/interpreter' }}
+      REVISION: ${{ github.sha }}
     steps:
       - uses: actions/checkout@v4
 
