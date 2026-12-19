@@ -1,0 +1,865 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (1858786 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <relation id="3153810" visible="true" version="56" changeset="189416284" timestamp="2026-09-22T19:07:24Z" user="hatul" uid="686490">
+  <member type="way" ref="673583686" role=""/>
+  <member type="way" ref="301041579" role=""/>
+  <member type="way" ref="673583702" role=""/>
+  <member type="way" ref="673583692" role=""/>
+  <member type="way" ref="673583703" role=""/>
+  <member type="way" ref="673583704" role=""/>
+  <member type="way" ref="301039427" role=""/>
+  <member type="way" ref="301039425" role=""/>
+  <member type="way" ref="495744426" role=""/>
+  <member type="way" ref="495744425" role=""/>
+  <member type="way" ref="496275746" role=""/>
+  <member type="way" ref="496275745" role=""/>
+  <member type="way" ref="282657079" role=""/>
+  <member type="way" ref="495792813" role=""/>
+  <member type="way" ref="367626506" role=""/>
+  <member type="way" ref="1063130901" role=""/>
+  <member type="way" ref="1063527752" role=""/>
+  <member type="way" ref="1063130902" role=""/>
+  <member type="way" ref="1063527753" role=""/>
+  <member type="way" ref="1063527754" role=""/>
+  <member type="way" ref="1063527760" role=""/>
+  <member type="way" ref="1063527755" role=""/>
+  <member type="way" ref="1063527756" role=""/>
+  <member type="way" ref="808444821" role=""/>
+  <member type="way" ref="552791721" role=""/>
+  <member type="way" ref="552791511" role=""/>
+  <member type="way" ref="552791697" role=""/>
+  <member type="way" ref="552791525" role=""/>
+  <member type="way" ref="110390591" role=""/>
+  <member type="way" ref="367606238" role=""/>
+  <member type="way" ref="367606240" role=""/>
+  <member type="way" ref="110461752" role=""/>
+  <member type="way" ref="110390599" role=""/>
+  <member type="way" ref="70991311" role=""/>
+  <member type="way" ref="1009342903" role=""/>
+  <member type="way" ref="70991326" role=""/>
+  <member type="way" ref="1009342906" role=""/>
+  <member type="way" ref="552410513" role=""/>
+  <member type="way" ref="1009342897" role=""/>
+  <member type="way" ref="1009342884" role=""/>
+  <member type="way" ref="1009342874" role=""/>
+  <member type="way" ref="568781952" role=""/>
+  <member type="way" ref="110390595" role=""/>
+  <member type="way" ref="110390587" role=""/>
+  <member type="way" ref="568781944" role=""/>
+  <member type="way" ref="110390600" role=""/>
+  <member type="way" ref="78631511" role=""/>
+  <member type="way" ref="62219930" role=""/>
+  <member type="way" ref="1107156859" role=""/>
+  <member type="way" ref="110390608" role=""/>
+  <member type="way" ref="358801903" role=""/>
+  <member type="way" ref="358803129" role=""/>
+  <tag k="colour" v="blue"/>
+  <tag k="description" v="קטע של שביל ישראל באופניים (IBT). תוואי מדברי מאתגר בו נפרסים נופים מדבריים מיוחדים. נרכוב לצד סלעי גיר, קירטון וצור מקומטים, דרך עורקי גבס, ואבן חול."/>
+  <tag k="image" v="http://www.ibt.org.il/images/galleries/shaharut-timna/IMG_0741.JPG"/>
+  <tag k="name" v="שחרות - תמנע (IBT)"/>
+  <tag k="name:en" v="Shaharut - Timna (IBT)"/>
+  <tag k="name:he" v="שחרות - תמנע (IBT)"/>
+  <tag k="network" v="rcn"/>
+  <tag k="operator" v="rtg"/>
+  <tag k="route" v="mtb"/>
+  <tag k="type" v="route"/>
+  <tag k="website" v="https://www.ibt.org.il/he/מקטעי_השביל/שחרות-תמנע"/>
+ </relation>
+ <relation id="3153811" visible="true" version="47" changeset="189416284" timestamp="2026-09-22T19:07:24Z" user="hatul" uid="686490">
+  <member type="way" ref="358803129" role="approach"/>
+  <member type="way" ref="358801903" role=""/>
+  <member type="way" ref="110390608" role=""/>
+  <member type="way" ref="1107156859" role=""/>
+  <member type="way" ref="62219930" role=""/>
+  <member type="way" ref="78631511" role=""/>
+  <member type="way" ref="110390600" role=""/>
+  <member type="way" ref="568781944" role=""/>
+  <member type="way" ref="110390587" role=""/>
+  <member type="way" ref="110390595" role=""/>
+  <member type="way" ref="568781954" role=""/>
+  <member type="way" ref="1009342901" role=""/>
+  <member type="way" ref="1009342902" role=""/>
+  <member type="way" ref="1346862110" role=""/>
+  <member type="way" ref="1346862108" role=""/>
+  <member type="way" ref="1346862109" role=""/>
+  <member type="way" ref="662939416" role=""/>
+  <member type="way" ref="662939413" role=""/>
+  <member type="way" ref="662939431" role=""/>
+  <member type="way" ref="662939428" role=""/>
+  <member type="way" ref="808461555" role=""/>
+  <member type="way" ref="808461557" role=""/>
+  <member type="way" ref="662939420" role=""/>
+  <member type="way" ref="662918632" role=""/>
+  <member type="way" ref="315440896" role=""/>
+  <member type="way" ref="1009342892" role=""/>
+  <member type="way" ref="110398610" role=""/>
+  <member type="way" ref="552864983" role=""/>
+  <member type="way" ref="1009342904" role=""/>
+  <member type="way" ref="1009342894" role=""/>
+  <member type="way" ref="1009342879" role=""/>
+  <member type="way" ref="808777703" role=""/>
+  <member type="way" ref="552864957" role=""/>
+  <member type="way" ref="552864872" role=""/>
+  <member type="way" ref="567855118" role=""/>
+  <member type="way" ref="110398607" role=""/>
+  <member type="way" ref="552864871" role=""/>
+  <member type="way" ref="552864860" role=""/>
+  <member type="way" ref="94343899" role=""/>
+  <member type="way" ref="889014999" role=""/>
+  <member type="way" ref="889014998" role=""/>
+  <member type="way" ref="110488890" role=""/>
+  <tag k="colour" v="blue"/>
+  <tag k="description" v="הקטע האחרון והקל יחסית של שביל ישראל באופניים (IBT)."/>
+  <tag k="image" v="https://ibt.org.il/images/galleries/timna-eilat/IBTride_075_Large.jpg"/>
+  <tag k="name" v="תמנע - אילת (IBT)"/>
+  <tag k="name:en" v="Timna - Eilat (IBT)"/>
+  <tag k="name:he" v="תמנע - אילת (IBT)"/>
+  <tag k="network" v="rcn"/>
+  <tag k="operator" v="rtg"/>
+  <tag k="route" v="mtb"/>
+  <tag k="type" v="route"/>
+  <tag k="website" v="https://ibt.org.il/he/מקטעי_השביל/תמנע-אילת"/>
+ </relation>
+ <relation id="3153817" visible="true" version="48" changeset="189672230" timestamp="2026-09-28T10:47:00Z" user="Ornits" uid="24450071">
+  <member type="way" ref="846394899" role=""/>
+  <member type="way" ref="263977780" role=""/>
+  <member type="way" ref="435636303" role=""/>
+  <member type="way" ref="259646600" role=""/>
+  <member type="way" ref="737495708" role=""/>
+  <member type="way" ref="737495710" role=""/>
+  <member type="way" ref="278020218" role=""/>
+  <member type="way" ref="278020219" role=""/>
+  <member type="way" ref="392661182" role=""/>
+  <member type="way" ref="407803977" role=""/>
+  <member type="way" ref="456174666" role=""/>
+  <member type="way" ref="339209147" role=""/>
+  <member type="way" ref="259646584" role=""/>
+  <member type="way" ref="351247277" role=""/>
+  <member type="way" ref="351247282" role=""/>
+  <member type="way" ref="278021423" role=""/>
+  <member type="way" ref="278021424" role=""/>
+  <member type="way" ref="407803997" role=""/>
+  <member type="way" ref="407803976" role=""/>
+  <member type="way" ref="278021426" role=""/>
+  <member type="way" ref="278021427" role=""/>
+  <member type="way" ref="339209150" role=""/>
+  <member type="way" ref="317519639" role=""/>
+  <member type="way" ref="278020217" role=""/>
+  <member type="way" ref="278020216" role=""/>
+  <member type="way" ref="278020213" role=""/>
+  <member type="way" ref="278020215" role=""/>
+  <member type="way" ref="278020214" role=""/>
+  <member type="way" ref="259401078" role=""/>
+  <member type="way" ref="306449648" role=""/>
+  <member type="way" ref="306449643" role=""/>
+  <member type="way" ref="570328304" role=""/>
+  <member type="way" ref="411133232" role=""/>
+  <member type="way" ref="407803980" role=""/>
+  <member type="way" ref="407803987" role=""/>
+  <member type="way" ref="1563095551" role=""/>
+  <member type="way" ref="411133203" role=""/>
+  <member type="way" ref="1213882673" role=""/>
+  <tag k="colour" v="blue"/>
+  <tag k="description" v="במקטע זה של שביל ישראל באופניים נרכב מעל מכתש רמון על המצוק ואז נרד אל קרקעיתו. המיקוד הוא בגיאולוגיה המיוחדת."/>
+  <tag k="description:he" v="מקטע של שביל ישראל באופניים (IBT) בו רוכבים מעל מכתש רמון על המצוק ואז יורדים אליו. המיקוד הוא בגיאולוגיה המיוחדת."/>
+  <tag k="image" v="http://www.ibt.org.il/images/galleries/ramon-beerot/20150313_084846.jpg"/>
+  <tag k="name" v="מצפה רמון - חאן בארות (IBT)"/>
+  <tag k="name:en" v="Mitzpe Ramon - Khan Be'erot (IBT)"/>
+  <tag k="name:he" v="מצפה רמון - חאן בארות (IBT)"/>
+  <tag k="network" v="rcn"/>
+  <tag k="operator" v="rtg"/>
+  <tag k="route" v="mtb"/>
+  <tag k="type" v="route"/>
+  <tag k="website" v="https://www.ibt.org.il/he/מקטעי_השביל/רמון-בארות"/>
+ </relation>
+ <relation id="3155352" visible="true" version="44" changeset="189416284" timestamp="2026-09-22T19:07:24Z" user="hatul" uid="686490">
+  <member type="way" ref="1429482733" role=""/>
+  <member type="way" ref="1429482735" role=""/>
+  <member type="way" ref="1429482734" role=""/>
+  <member type="way" ref="339594550" role=""/>
+  <member type="way" ref="339594604" role=""/>
+  <member type="way" ref="339594548" role=""/>
+  <member type="way" ref="452890611" role=""/>
+  <member type="way" ref="1339049677" role=""/>
+  <member type="way" ref="1125838986" role=""/>
+  <member type="way" ref="1125781407" role=""/>
+  <member type="way" ref="1125781404" role=""/>
+  <member type="way" ref="161845152" role=""/>
+  <member type="way" ref="366142904" role=""/>
+  <member type="way" ref="1269016661" role=""/>
+  <member type="way" ref="1103267310" role=""/>
+  <member type="way" ref="108124686" role=""/>
+  <member type="way" ref="108187890" role=""/>
+  <member type="way" ref="367255707" role=""/>
+  <member type="way" ref="367255708" role=""/>
+  <member type="way" ref="322641447" role=""/>
+  <member type="way" ref="322641446" role=""/>
+  <member type="way" ref="1378913323" role=""/>
+  <member type="way" ref="427796329" role=""/>
+  <member type="way" ref="660696233" role=""/>
+  <member type="way" ref="1429485940" role=""/>
+  <member type="way" ref="1429485939" role=""/>
+  <member type="way" ref="1429485941" role=""/>
+  <member type="way" ref="1429485943" role=""/>
+  <member type="way" ref="521210578" role=""/>
+  <tag k="colour" v="blue"/>
+  <tag k="description" v="קטע של שביל ישראל באופניים (IBT) עם נופי נחלים ומדבר נידחים, דמויי סוואנה אפריקאית. נחצה ביום זה את הנחלים הגדולים: עשוש, ופארן."/>
+  <tag k="image" v="https://ibt.org.il/images/galleries/moa-faran/100_1195ccc.jpg"/>
+  <tag k="name" v="מואה - פארן (IBT)"/>
+  <tag k="name:en" v="Moa - Paran (IBT)"/>
+  <tag k="name:he" v="מואה - פארן (IBT)"/>
+  <tag k="network" v="rcn"/>
+  <tag k="operator" v="rtg"/>
+  <tag k="route" v="mtb"/>
+  <tag k="type" v="route"/>
+  <tag k="website" v="https://ibt.org.il/he/מקטעי_השביל/מואה-פארן"/>
+ </relation>
+ <relation id="4224517" visible="true" version="55" changeset="189672230" timestamp="2026-09-28T10:47:00Z" user="Ornits" uid="24450071">
+  <member type="way" ref="411133232" role=""/>
+  <member type="way" ref="570328304" role=""/>
+  <member type="way" ref="306449643" role=""/>
+  <member type="way" ref="590285462" role=""/>
+  <member type="way" ref="590285463" role=""/>
+  <member type="way" ref="590285464" role=""/>
+  <member type="way" ref="590285466" role=""/>
+  <member type="way" ref="590285467" role=""/>
+  <member type="way" ref="1563095558" role=""/>
+  <member type="way" ref="306447220" role=""/>
+  <member type="way" ref="314373444" role=""/>
+  <member type="way" ref="1497896744" role=""/>
+  <member type="way" ref="314369374" role=""/>
+  <member type="way" ref="339278328" role=""/>
+  <member type="way" ref="339273520" role=""/>
+  <member type="way" ref="1161032559" role=""/>
+  <member type="way" ref="316191896" role=""/>
+  <member type="way" ref="339278332" role=""/>
+  <member type="way" ref="359085300" role=""/>
+  <member type="way" ref="359085306" role=""/>
+  <member type="way" ref="474106848" role=""/>
+  <member type="way" ref="359085311" role=""/>
+  <member type="way" ref="397748295" role=""/>
+  <member type="way" ref="359085315" role=""/>
+  <member type="way" ref="359085319" role=""/>
+  <member type="way" ref="314372607" role=""/>
+  <member type="way" ref="314266917" role=""/>
+  <member type="way" ref="1429489262" role=""/>
+  <member type="way" ref="1429491654" role=""/>
+  <member type="way" ref="248187014" role=""/>
+  <member type="way" ref="1161040459" role=""/>
+  <member type="way" ref="1497896745" role=""/>
+  <member type="way" ref="1497896746" role=""/>
+  <member type="way" ref="314369376" role=""/>
+  <member type="way" ref="314369377" role=""/>
+  <member type="way" ref="314371236" role=""/>
+  <member type="way" ref="1497900776" role=""/>
+  <member type="way" ref="1497900775" role=""/>
+  <member type="way" ref="359085296" role=""/>
+  <member type="way" ref="1497898354" role=""/>
+  <tag k="colour" v="blue"/>
+  <tag k="description" v="קטע של שביל ישראל לאופניים שהוא חלק מדרך הבשמים. נתיב שיירות גמלים עמוסות תבלינים ובשמים שהידועים בהם הם המור והלבונה. 'דרך הבשמים' הוכרזה כאתר מורשת עולמית בשנת 2005. במהלך הרכיבה נעבור על פני מצדים קדומים, בין קירותיו הזקופים של קניון נחל נקרות ותאי שטח"/>
+  <tag k="description:he" v="קטע של שביל ישראל לאופניים (IBT) על דרך הבשמים. נתיב שיירות גמלים עמוסות תבלינים ובשמים שהידועים בהם הם המור והלבונה. 'דרך הבשמים' הוכרזה כאתר מורשת עולמית בשנת 2005. במהלך הרכיבה נעבור על פני מצדים קדומים, בין קירותיו הזקופים של קניון נחל נקרות ותאי שטח"/>
+  <tag k="image" v="https://ibt.org.il/images/galleries/beerot-moa/IMG_20170407_075728.jpg"/>
+  <tag k="mtb:type" v="allmountain"/>
+  <tag k="name" v="חאן בארות - מואה (IBT)"/>
+  <tag k="name:en" v="Khan Be'erot - Moa (IBT)"/>
+  <tag k="name:he" v="חאן בארות - מואה (IBT)"/>
+  <tag k="network" v="rcn"/>
+  <tag k="operator" v="rtg"/>
+  <tag k="route" v="mtb"/>
+  <tag k="type" v="route"/>
+  <tag k="website" v="https://www.ibt.org.il/he/מקטעי_השביל/בארות-מואה"/>
+ </relation>
+ <relation id="4242012" visible="true" version="33" changeset="189416284" timestamp="2026-09-22T19:07:24Z" user="hatul" uid="686490">
+  <member type="way" ref="1376683318" role="1"/>
+  <member type="way" ref="1376683772" role=""/>
+  <member type="way" ref="1376683771" role=""/>
+  <member type="way" ref="315323540" role="2"/>
+  <member type="way" ref="315325493" role="3"/>
+  <member type="way" ref="60132668" role=""/>
+  <member type="way" ref="60132667" role=""/>
+  <member type="way" ref="60199385" role=""/>
+  <member type="way" ref="314429076" role=""/>
+  <member type="way" ref="806384804" role=""/>
+  <member type="way" ref="806384808" role=""/>
+  <member type="way" ref="806384807" role=""/>
+  <member type="way" ref="806384810" role=""/>
+  <member type="way" ref="315323542" role=""/>
+  <member type="way" ref="949938889" role=""/>
+  <member type="way" ref="949938888" role=""/>
+  <member type="way" ref="315323543" role=""/>
+  <member type="way" ref="806384812" role=""/>
+  <member type="way" ref="315323544" role=""/>
+  <member type="way" ref="808323081" role=""/>
+  <member type="way" ref="315324655" role=""/>
+  <member type="way" ref="315324657" role=""/>
+  <member type="way" ref="808410000" role=""/>
+  <member type="way" ref="397749239" role=""/>
+  <member type="way" ref="397749242" role=""/>
+  <member type="way" ref="117494057" role=""/>
+  <member type="way" ref="315325438" role=""/>
+  <member type="way" ref="315383065" role=""/>
+  <member type="way" ref="808410004" role=""/>
+  <member type="way" ref="808410005" role=""/>
+  <member type="way" ref="314429061" role=""/>
+  <member type="way" ref="1121152714" role=""/>
+  <member type="way" ref="1121152713" role=""/>
+  <member type="way" ref="1200748170" role=""/>
+  <member type="way" ref="1200748171" role=""/>
+  <tag k="colour" v="blue"/>
+  <tag k="description" v="קטע של שביל ישראל באופניים שעובר באזור מישורי עם דרכי עפר לא טכניות. נחצה את מישור נחל חיון רחב הידיים לכיוון שלוחת נוצה, הנקודה הגבוהה ביותר בערבה."/>
+  <tag k="description:he" v="קטע של שביל ישראל באופניים (IBT) העובר באזור מישורי עם דרכי עפר לא טכניות. נחצה את מישור נחל חיון רחב הידיים לכיוון שלוחת נוצה, הנקודה הגבוהה ביותר בערבה."/>
+  <tag k="image" v="https://ibt.org.il/images/galleries/faran-yael/IMG_7640.JPG"/>
+  <tag k="mtb:type" v="crosscountry"/>
+  <tag k="name" v="פארן - יהל (IBT)"/>
+  <tag k="name:en" v="Paran - Yahal (IBT)"/>
+  <tag k="name:he" v="פארן - יהל (IBT)"/>
+  <tag k="network" v="rcn"/>
+  <tag k="operator" v="rtg"/>
+  <tag k="route" v="mtb"/>
+  <tag k="type" v="route"/>
+  <tag k="website" v="https://ibt.org.il/he/מקטעי_השביל/פארן-יהל"/>
+ </relation>
+ <relation id="4437649" visible="true" version="24" changeset="189536156" timestamp="2026-09-25T10:10:00Z" user="hatul" uid="686490">
+  <member type="way" ref="31523493" role=""/>
+  <member type="way" ref="627995078" role=""/>
+  <member type="way" ref="282652968" role=""/>
+  <member type="way" ref="538357342" role=""/>
+  <member type="way" ref="538357345" role=""/>
+  <member type="way" ref="300418943" role=""/>
+  <member type="way" ref="538357348" role=""/>
+  <member type="way" ref="538357349" role=""/>
+  <member type="way" ref="282653469" role=""/>
+  <member type="way" ref="428783963" role=""/>
+  <member type="way" ref="1212597218" role=""/>
+  <member type="way" ref="315292048" role=""/>
+  <member type="way" ref="315373297" role=""/>
+  <member type="way" ref="315292043" role=""/>
+  <member type="way" ref="315292035" role=""/>
+  <member type="way" ref="552791762" role=""/>
+  <member type="way" ref="1009852047" role=""/>
+  <member type="way" ref="1009852054" role=""/>
+  <member type="way" ref="315372494" role=""/>
+  <tag k="colour" v="blue"/>
+  <tag k="description" v="קטע משביל ישראל לאופניים (IBT). על אף שקצר יחסית, עובר במגוון תאי שטח נופיים שונים. השביל ייקח אותנו לאורך נחלי מדבר טיפוסיים, יעבור בדיונות קסומות ויסתיים ברכיבה על שפת מצוק שממנו תצפיות לעבר הערבה והרי אדום."/>
+  <tag k="mtb:type" v="allmountain"/>
+  <tag k="name" v="נאות סמדר - שחרות (IBT)"/>
+  <tag k="name:en" v="Neot Samadar - Shaharut (IBT)"/>
+  <tag k="name:he" v="נאות סמדר - שחרות (IBT)"/>
+  <tag k="network" v="rcn"/>
+  <tag k="operator" v="rtg"/>
+  <tag k="route" v="mtb"/>
+  <tag k="type" v="route"/>
+  <tag k="website" v="https://ibt.org.il/he/מקטעי_השביל/נאות-סמדר-שחרות"/>
+ </relation>
+ <relation id="7964494" visible="true" version="55" changeset="193213145" timestamp="2026-12-12T21:57:07Z" user="zstadler" uid="3127">
+  <member type="way" ref="454928917" role="approach"/>
+  <member type="way" ref="1213529202" role=""/>
+  <member type="way" ref="1213529209" role=""/>
+  <member type="way" ref="1213529204" role=""/>
+  <member type="way" ref="1213529205" role=""/>
+  <member type="way" ref="826148778" role=""/>
+  <member type="way" ref="826148779" role=""/>
+  <member type="way" ref="1167584703" role=""/>
+  <member type="way" ref="826148782" role=""/>
+  <member type="way" ref="823486843" role=""/>
+  <member type="way" ref="826148785" role=""/>
+  <member type="way" ref="865975864" role=""/>
+  <member type="way" ref="865975865" role=""/>
+  <member type="way" ref="516100729" role=""/>
+  <member type="way" ref="826148791" role=""/>
+  <member type="way" ref="826148792" role=""/>
+  <member type="way" ref="1167584702" role=""/>
+  <member type="way" ref="826167733" role=""/>
+  <member type="way" ref="30612840" role=""/>
+  <member type="way" ref="826167734" role=""/>
+  <member type="way" ref="826167735" role=""/>
+  <member type="way" ref="826167737" role=""/>
+  <member type="way" ref="1033350092" role=""/>
+  <member type="way" ref="1033350093" role=""/>
+  <member type="way" ref="887636304" role=""/>
+  <member type="way" ref="358839032" role=""/>
+  <member type="way" ref="407540277" role=""/>
+  <member type="way" ref="822146283" role=""/>
+  <member type="way" ref="1134015375" role=""/>
+  <member type="way" ref="1209716546" role=""/>
+  <member type="way" ref="1134015374" role=""/>
+  <member type="way" ref="823716774" role=""/>
+  <member type="way" ref="1134013158" role=""/>
+  <member type="way" ref="342842717" role=""/>
+  <member type="way" ref="1134013170" role=""/>
+  <member type="way" ref="1250249875" role=""/>
+  <member type="way" ref="1250249876" role=""/>
+  <member type="way" ref="1250250998" role=""/>
+  <member type="way" ref="1250251000" role=""/>
+  <member type="way" ref="1250251001" role=""/>
+  <member type="way" ref="822146284" role=""/>
+  <member type="way" ref="824133819" role=""/>
+  <member type="way" ref="1120176831" role=""/>
+  <member type="way" ref="823375369" role=""/>
+  <member type="way" ref="1134013160" role=""/>
+  <member type="way" ref="1134013162" role=""/>
+  <member type="way" ref="1134013165" role=""/>
+  <member type="way" ref="1134013166" role=""/>
+  <member type="way" ref="826169187" role=""/>
+  <member type="way" ref="521609526" role=""/>
+  <member type="way" ref="826187757" role=""/>
+  <member type="way" ref="242664827" role=""/>
+  <member type="way" ref="242664831" role=""/>
+  <member type="way" ref="34969046" role=""/>
+  <member type="way" ref="485840701" role=""/>
+  <member type="way" ref="1250264135" role=""/>
+  <member type="way" ref="1134013169" role=""/>
+  <member type="way" ref="699487081" role=""/>
+  <member type="way" ref="407803986" role=""/>
+  <member type="way" ref="407803985" role=""/>
+  <member type="way" ref="174951842" role=""/>
+  <member type="way" ref="1164526178" role=""/>
+  <member type="way" ref="1164526176" role=""/>
+  <member type="way" ref="1164526179" role=""/>
+  <member type="way" ref="485840687" role=""/>
+  <member type="way" ref="1134013171" role=""/>
+  <member type="way" ref="824148680" role=""/>
+  <member type="way" ref="454967830" role=""/>
+  <member type="way" ref="784141663" role=""/>
+  <member type="way" ref="160040743" role=""/>
+  <member type="way" ref="454967825" role=""/>
+  <member type="way" ref="351136272" role=""/>
+  <member type="way" ref="454929195" role=""/>
+  <member type="way" ref="1593833220" role=""/>
+  <member type="way" ref="467625826" role=""/>
+  <member type="way" ref="463036638" role=""/>
+  <member type="way" ref="463036639" role=""/>
+  <member type="way" ref="463036641" role=""/>
+  <member type="way" ref="455244698" role=""/>
+  <member type="way" ref="361418438" role=""/>
+  <member type="way" ref="94336027" role=""/>
+  <member type="way" ref="52399778" role=""/>
+  <member type="way" ref="407552204" role=""/>
+  <member type="way" ref="306099760" role=""/>
+  <member type="way" ref="826142237" role=""/>
+  <member type="way" ref="826142238" role=""/>
+  <member type="way" ref="544855019" role=""/>
+  <tag k="colour" v="blue"/>
+  <tag k="description:en" v="IBT segment from Sde Boker to Mitzpe Ramon. A long climb..."/>
+  <tag k="description:he" v="שביל ישראל לאופניים (IBT), מקטע שדה בוקר - מצפה רמון. עליה מתמשכת..."/>
+  <tag k="image" v="https://ibt.org.il/images/galleries/sde-boker-mitzpe/IMG_7745.jpg"/>
+  <tag k="image1" v="https://upload.wikimedia.org/wikipedia/commons/d/d6/Mapeak_Sde_Boker_-_Mitzpe_Ramon_(IBT).jpeg"/>
+  <tag k="image2" v="https://upload.wikimedia.org/wikipedia/commons/a/a2/Mapeak_Sde_Boker_cycling_area.jpeg"/>
+  <tag k="name" v="שדה בוקר - מצפה רמון (IBT)"/>
+  <tag k="name:en" v="Sde Boker - Mitzpe Ramon (IBT)"/>
+  <tag k="name:he" v="שדה בוקר - מצפה רמון (IBT)"/>
+  <tag k="network" v="rcn"/>
+  <tag k="operator" v="rtg"/>
+  <tag k="osmc:symbol" v="blue:white:blue_dot"/>
+  <tag k="route" v="mtb"/>
+  <tag k="type" v="route"/>
+  <tag k="website" v="https://ibt.org.il/he/מקטעי_השביל/שדה-בוקר-מצפה-רמון"/>
+ </relation>
+ <relation id="10464160" visible="true" version="42" changeset="189416284" timestamp="2026-09-22T19:07:24Z" user="hatul" uid="686490">
+  <member type="way" ref="1429492323" role="approach"/>
+  <member type="way" ref="823481065" role=""/>
+  <member type="way" ref="1241676941" role=""/>
+  <member type="way" ref="1481078880" role=""/>
+  <member type="way" ref="1481078879" role=""/>
+  <member type="way" ref="1481078875" role=""/>
+  <member type="way" ref="1481078876" role=""/>
+  <member type="way" ref="823481064" role=""/>
+  <member type="way" ref="780225785" role=""/>
+  <member type="way" ref="723352024" role=""/>
+  <member type="way" ref="252753478" role=""/>
+  <member type="way" ref="973043722" role=""/>
+  <member type="way" ref="723589867" role=""/>
+  <member type="way" ref="1149448189" role=""/>
+  <member type="way" ref="1015103076" role=""/>
+  <member type="way" ref="1229167480" role=""/>
+  <member type="way" ref="1229167479" role=""/>
+  <member type="way" ref="298811978" role=""/>
+  <member type="way" ref="972371456" role=""/>
+  <member type="way" ref="1244623865" role=""/>
+  <member type="way" ref="972378306" role=""/>
+  <member type="way" ref="780223021" role=""/>
+  <member type="way" ref="823485409" role=""/>
+  <member type="way" ref="758053119" role=""/>
+  <member type="way" ref="1221270206" role=""/>
+  <member type="way" ref="1221270207" role=""/>
+  <member type="way" ref="758053122" role=""/>
+  <member type="way" ref="780630293" role=""/>
+  <member type="way" ref="1015314933" role=""/>
+  <member type="way" ref="747077199" role=""/>
+  <member type="way" ref="826069378" role=""/>
+  <member type="way" ref="826069376" role=""/>
+  <member type="way" ref="826069379" role=""/>
+  <member type="way" ref="810403109" role=""/>
+  <member type="way" ref="301268910" role=""/>
+  <member type="way" ref="723589891" role=""/>
+  <member type="way" ref="750293010" role=""/>
+  <member type="way" ref="750293011" role=""/>
+  <member type="way" ref="759554587" role=""/>
+  <tag k="colour" v="blue"/>
+  <tag k="description" v="קטע של שביל ישראל לאופניים (IBT). שביל זורם בנוף מדברי מקסים. הממשיכים אל נוה זוהר לא חייבים להגיע למצדה ויכולים להתחבר לקטע הבא."/>
+  <tag k="description:en" v="This is the first (northern) segment of Israel Bike Trail (IBT). A flowing singletrack in an enchanting desert scenery. The trail shown here includes the update near Arad from January 2024."/>
+  <tag k="description:he" v="זהו המקטע הראשון בשביל ישראל לאופניים (IBT) והוא סינגל זורם בנוף מדברי מקסים. הקובץ כאן כולל את העדכון מינואר 2024. הממשיכים לקטע הבא אל נוה זוהר לא חייבים להגיע למצדה ויכולים לפנות דרומה קודם. יש שילוט."/>
+  <tag k="image" v="https://upload.wikimedia.org/wikipedia/commons/e/eb/IHM_כפר_הנוקדים-מצדה.jpeg"/>
+  <tag k="image1" v="https://upload.wikimedia.org/wikipedia/commons/7/7d/Mapeak_Arad_-_Masada_(IBT).jpeg"/>
+  <tag k="image2" v="https://upload.wikimedia.org/wikipedia/commons/0/0e/Mapeak_Arad_-_Masada_(IBT)_1.jpeg"/>
+  <tag k="image3" v="https://upload.wikimedia.org/wikipedia/commons/9/96/Mapeak_Arad_-_Masada_(IBT)_2.jpeg"/>
+  <tag k="name" v="ערד - מצדה (IBT)"/>
+  <tag k="name:en" v="Arad - Masada (IBT)"/>
+  <tag k="name:he" v="ערד - מצדה (IBT)"/>
+  <tag k="network" v="rcn"/>
+  <tag k="operator" v="rtg"/>
+  <tag k="route" v="mtb"/>
+  <tag k="type" v="route"/>
+  <tag k="website" v="https://ibt.org.il/he/מקטעי_השביל/ערד-מצדה-2"/>
+ </relation>
+ <relation id="10464161" visible="true" version="49" changeset="189602975" timestamp="2026-09-26T19:26:25Z" user="Tsur Halamish" uid="5556216">
+  <member type="way" ref="759554587" role="approach"/>
+  <member type="way" ref="750293010" role=""/>
+  <member type="way" ref="810403109" role=""/>
+  <member type="way" ref="826069379" role=""/>
+  <member type="way" ref="826069376" role=""/>
+  <member type="way" ref="826069378" role=""/>
+  <member type="way" ref="747077199" role=""/>
+  <member type="way" ref="1015314933" role=""/>
+  <member type="way" ref="139534329" role=""/>
+  <member type="way" ref="723352032" role=""/>
+  <member type="way" ref="747083144" role=""/>
+  <member type="way" ref="1227454188" role=""/>
+  <member type="way" ref="758058787" role=""/>
+  <member type="way" ref="747080349" role=""/>
+  <member type="way" ref="758058785" role=""/>
+  <member type="way" ref="865623194" role=""/>
+  <member type="way" ref="865623604" role=""/>
+  <member type="way" ref="747080348" role=""/>
+  <member type="way" ref="1244626022" role=""/>
+  <member type="way" ref="58521184" role=""/>
+  <member type="way" ref="90852521" role=""/>
+  <member type="way" ref="810382741" role=""/>
+  <member type="way" ref="90852519" role=""/>
+  <member type="way" ref="810382747" role=""/>
+  <member type="way" ref="747080347" role=""/>
+  <member type="way" ref="1498379587" role=""/>
+  <member type="way" ref="1498379585" role=""/>
+  <member type="way" ref="758058781" role=""/>
+  <member type="way" ref="810382744" role=""/>
+  <member type="way" ref="747080346" role=""/>
+  <member type="way" ref="1147339113" role=""/>
+  <member type="way" ref="1147339102" role=""/>
+  <member type="way" ref="1147339104" role=""/>
+  <member type="way" ref="1147339101" role=""/>
+  <member type="way" ref="1147339105" role=""/>
+  <member type="way" ref="1147339112" role=""/>
+  <member type="way" ref="1147339110" role=""/>
+  <member type="way" ref="1147339107" role=""/>
+  <member type="way" ref="1147339114" role=""/>
+  <member type="way" ref="758054558" role=""/>
+  <member type="way" ref="1147423066" role=""/>
+  <member type="way" ref="761571539" role=""/>
+  <member type="way" ref="1240014238" role=""/>
+  <member type="way" ref="747077202" role=""/>
+  <member type="way" ref="1240014235" role=""/>
+  <member type="way" ref="1240014239" role=""/>
+  <member type="way" ref="758054552" role=""/>
+  <member type="way" ref="747077201" role=""/>
+  <member type="way" ref="758054551" role=""/>
+  <member type="way" ref="747077200" role=""/>
+  <member type="way" ref="758054549" role=""/>
+  <member type="way" ref="747083648" role=""/>
+  <member type="way" ref="767617361" role=""/>
+  <member type="way" ref="317667214" role=""/>
+  <member type="way" ref="1149449615" role=""/>
+  <member type="way" ref="1244630271" role=""/>
+  <member type="way" ref="747083145" role=""/>
+  <member type="way" ref="809467092" role=""/>
+  <member type="way" ref="758058791" role=""/>
+  <member type="way" ref="1505710822" role=""/>
+  <member type="way" ref="1505710818" role=""/>
+  <member type="way" ref="1505710816" role=""/>
+  <member type="way" ref="809467093" role=""/>
+  <member type="way" ref="1227454183" role=""/>
+  <member type="way" ref="1241921217" role=""/>
+  <member type="way" ref="1147339103" role=""/>
+  <member type="way" ref="1240014237" role=""/>
+  <member type="way" ref="1227454182" role=""/>
+  <member type="way" ref="1244627062" role=""/>
+  <member type="way" ref="758058790" role=""/>
+  <member type="way" ref="1227454189" role=""/>
+  <member type="way" ref="1227454190" role=""/>
+  <member type="way" ref="747083143" role=""/>
+  <member type="way" ref="758058789" role=""/>
+  <member type="way" ref="747083142" role=""/>
+  <member type="way" ref="627080049" role=""/>
+  <member type="way" ref="723589891" role=""/>
+  <member type="way" ref="301268910" role=""/>
+  <member type="way" ref="750293011" role=""/>
+  <tag k="colour" v="blue"/>
+  <tag k="description" v="קטע של שביל ישראל לאופניים (IBT)."/>
+  <tag k="description:en" v="A wonderful segment the Israel Bicycle Trail (IBT). Spectacular views to the dead see with the Jordanian mountains in the horizon. Towards the end, a flowing singletrack makes descending the steep Ma'ale Zaron, accessible not just for downhillers."/>
+  <tag k="description:he" v="מקטע שביל ישראל לאופניים (IBT). בדרך מספר תצפיות יפות לים המלח כשהמרשימה היא מנחל בוקק אל המלונות ובריכות האידוי. בסיום נרד למצד זהר בסינגל שהנגיש את מעלה זרון. לאורך הדרך מעט מאוד נקודת מוצלות ואין מילוי מים."/>
+  <tag k="image" v="https://ibt.org.il/images/galleries/masada-nevezohar/IMG_2152.jpg"/>
+  <tag k="image1" v="https://upload.wikimedia.org/wikipedia/commons/e/e3/IHM_מצדה_-_נווה_זוהר_(IBT).jpeg"/>
+  <tag k="image2" v="https://upload.wikimedia.org/wikipedia/commons/1/19/IHM_מצדה_-_נווה_זוהר_(IBT)_1.jpeg"/>
+  <tag k="image3" v="https://upload.wikimedia.org/wikipedia/commons/8/87/IHM_מצדה_-_נווה_זוהר_(IBT)_2.jpeg"/>
+  <tag k="image4" v="https://upload.wikimedia.org/wikipedia/commons/7/70/Mapeak_Masada_-_Neve_Zohar_(IBT).jpeg"/>
+  <tag k="name" v="מצדה - נווה זוהר (IBT)"/>
+  <tag k="name:en" v="Masada - Neve Zohar (IBT)"/>
+  <tag k="name:he" v="מצדה - נווה זוהר (IBT)"/>
+  <tag k="network" v="rcn"/>
+  <tag k="operator" v="rtg"/>
+  <tag k="route" v="mtb"/>
+  <tag k="type" v="route"/>
+  <tag k="website" v="https://ibt.org.il/he/מקטעי_השביל/מצדה-נווה-זוהר"/>
+ </relation>
+ <relation id="10477887" visible="true" version="40" changeset="186358970" timestamp="2026-07-25T17:32:43Z" user="Tsur Halamish" uid="5556216">
+  <member type="way" ref="1241921216" role=""/>
+  <member type="way" ref="359548432" role=""/>
+  <member type="way" ref="161703780" role=""/>
+  <member type="way" ref="298987414" role=""/>
+  <member type="way" ref="723589934" role=""/>
+  <member type="way" ref="1241921218" role=""/>
+  <member type="way" ref="683083656" role=""/>
+  <member type="way" ref="181440266" role=""/>
+  <member type="way" ref="181440274" role=""/>
+  <member type="way" ref="1370786893" role=""/>
+  <member type="way" ref="1459995992" role=""/>
+  <member type="way" ref="1459995993" role=""/>
+  <member type="way" ref="1459995995" role=""/>
+  <member type="way" ref="1459995996" role=""/>
+  <member type="way" ref="1429504179" role=""/>
+  <member type="way" ref="1429504180" role=""/>
+  <member type="way" ref="1429504181" role=""/>
+  <member type="way" ref="1297657193" role=""/>
+  <member type="way" ref="1429504183" role=""/>
+  <member type="way" ref="1297657348" role=""/>
+  <member type="way" ref="1459995998" role=""/>
+  <member type="way" ref="1544615879" role=""/>
+  <member type="way" ref="284845632" role=""/>
+  <member type="way" ref="284845635" role=""/>
+  <member type="way" ref="1429469922" role=""/>
+  <member type="way" ref="1429469661" role=""/>
+  <member type="way" ref="181459782" role=""/>
+  <member type="way" ref="1459986717" role=""/>
+  <member type="way" ref="298987400" role=""/>
+  <member type="way" ref="723589939" role=""/>
+  <member type="way" ref="90691008" role=""/>
+  <member type="way" ref="298987401" role=""/>
+  <member type="way" ref="90690780" role=""/>
+  <member type="way" ref="266911209" role=""/>
+  <member type="way" ref="1459986187" role=""/>
+  <member type="way" ref="1459986186" role=""/>
+  <member type="way" ref="298987389" role=""/>
+  <member type="way" ref="315461406" role=""/>
+  <member type="way" ref="315461407" role=""/>
+  <member type="way" ref="298987393" role=""/>
+  <member type="way" ref="298987390" role=""/>
+  <member type="way" ref="298987392" role=""/>
+  <member type="way" ref="266911210" role=""/>
+  <member type="way" ref="298987391" role=""/>
+  <member type="way" ref="723355886" role=""/>
+  <member type="way" ref="298987394" role=""/>
+  <tag k="colour" v="blue"/>
+  <tag k="description" v="מקטע של שביל ישראל לאופניים"/>
+  <tag k="description:en" v="A segment of the Israel Bike Trail (IBT)"/>
+  <tag k="description:he" v="מקטע שביל ישראל לאופניים (IBT) מנווה זוהר לצומת נאות הכיכר. המקטע מתחיל בנחל פרצים, ממשיך לאורך נחל אמיעז ולבסוף חותך ערוצי ואדיות באיזור נחל חמרית. שימו לב: נחל אמיעז חשוד במיקוש! חובה לרכב בהתאם לשילוט ובשום מצב לא לרדת מהשביל."/>
+  <tag k="image" v="https://upload.wikimedia.org/wikipedia/commons/8/88/IHM_מנווה_זוהר_לצומת_נאות_הכיכר_(IBT)_1.jpeg"/>
+  <tag k="name" v="נווה זוהר - כיכר סדום (IBT)"/>
+  <tag k="name:en" v="Neve Zohaer - Neot Hakikar (IBT)"/>
+  <tag k="name:he" v="נווה זוהר - כיכר סדום (IBT)"/>
+  <tag k="network" v="rcn"/>
+  <tag k="operator" v="rtg"/>
+  <tag k="route" v="mtb"/>
+  <tag k="type" v="route"/>
+ </relation>
+ <relation id="12468443" visible="true" version="35" changeset="181066255" timestamp="2026-04-08T19:18:57Z" user="Tsur Halamish" uid="5556216">
+  <member type="way" ref="917486300" role=""/>
+  <member type="way" ref="1031938975" role=""/>
+  <member type="way" ref="542503924" role=""/>
+  <member type="way" ref="275929281" role=""/>
+  <member type="way" ref="275925830" role=""/>
+  <member type="way" ref="275929280" role=""/>
+  <member type="way" ref="315384426" role=""/>
+  <member type="way" ref="1251112404" role=""/>
+  <member type="way" ref="300975579" role=""/>
+  <member type="way" ref="1251112405" role=""/>
+  <member type="way" ref="315385006" role=""/>
+  <member type="way" ref="299260310" role=""/>
+  <member type="way" ref="92692933" role=""/>
+  <member type="way" ref="627995077" role=""/>
+  <member type="way" ref="31582524" role=""/>
+  <tag k="colour" v="blue"/>
+  <tag k="description" v="מקטע עדכני לשביל ישראל באופניים, מיהל למעלה קטורה. זהו החלק הצפוני של מה שנקרא בעבר סינגל הבולבוסים והוכשר לאחרונה לטובת שביל ישראל."/>
+  <tag k="description:en" v="From Yahel via Ma'ala Ktora to Neeot Smader."/>
+  <tag k="description:he" v="מיהל דרך מעלה קטורה לנאות סמדר. חלקו הצפוני הוא המקטע הצפוני של סינגל הבולבוסים עד ששופץ. פונה מערבה אל מעלה קטורה שהחל כנאקב עתיק, מעבר שיירות גמלים בנחל קטורה, והוכשר לאופניים."/>
+  <tag k="from" v="יהל"/>
+  <tag k="name" v="יהל - נאות סמדר (IBT)"/>
+  <tag k="name:en" v="Yahal - Neot Smadar (IBT)"/>
+  <tag k="name:he" v="יהל - נאות סמדר (IBT)"/>
+  <tag k="network" v="lcn"/>
+  <tag k="operator" v="מועצה מקומית אילות"/>
+  <tag k="route" v="mtb"/>
+  <tag k="to" v="קטורה"/>
+  <tag k="type" v="route"/>
+ </relation>
+ <relation id="19400157" visible="true" version="19" changeset="189585035" timestamp="2026-09-26T12:13:00Z" user="Tsur Halamish" uid="5556216">
+  <member type="way" ref="1365030644" role="approach"/>
+  <member type="way" ref="1365699679" role=""/>
+  <member type="way" ref="1426434970" role=""/>
+  <member type="way" ref="1426434972" role=""/>
+  <member type="way" ref="1426434969" role=""/>
+  <member type="way" ref="290488511" role=""/>
+  <member type="way" ref="1456834830" role=""/>
+  <member type="way" ref="1431457794" role=""/>
+  <member type="way" ref="1478597252" role=""/>
+  <member type="way" ref="1497156638" role=""/>
+  <member type="way" ref="859620853" role=""/>
+  <member type="way" ref="1426434971" role=""/>
+  <member type="way" ref="1418674700" role=""/>
+  <tag k="colour" v="blue"/>
+  <tag k="description" v="סינגל הר חירן , חלק משביל ישראל לאופניים"/>
+  <tag k="description:he" v="סינגל הר חירן , חלק משביל ישראל לאופניים"/>
+  <tag k="from" v="סינגל מיתר"/>
+  <tag k="name" v="Hiran Mt. Singletrack (IBT)"/>
+  <tag k="name:en" v="Hiran Mt. Singletrack (IBT)"/>
+  <tag k="name:he" v="סינגל הר חירן (IBT)"/>
+  <tag k="network" v="rcn"/>
+  <tag k="route" v="mtb"/>
+  <tag k="to" v="הר חירן"/>
+  <tag k="type" v="route"/>
+ </relation>
+ <relation id="19541733" visible="true" version="27" changeset="189586519" timestamp="2026-09-26T12:45:55Z" user="Tsur Halamish" uid="5556216">
+  <member type="way" ref="1562502932" role="approach"/>
+  <member type="way" ref="1419120927" role=""/>
+  <member type="way" ref="1433530813" role=""/>
+  <member type="way" ref="1525586973" role=""/>
+  <member type="way" ref="1286749839" role=""/>
+  <member type="way" ref="298810687" role=""/>
+  <member type="way" ref="1308270662" role=""/>
+  <member type="way" ref="1308270660" role=""/>
+  <member type="way" ref="1308270659" role=""/>
+  <member type="way" ref="1525586974" role=""/>
+  <member type="way" ref="1525589426" role=""/>
+  <member type="way" ref="1525586975" role=""/>
+  <member type="way" ref="1308270657" role=""/>
+  <member type="way" ref="1525586976" role=""/>
+  <member type="way" ref="1525586977" role=""/>
+  <member type="way" ref="1525597118" role=""/>
+  <member type="way" ref="1544629809" role=""/>
+  <member type="way" ref="88115787" role=""/>
+  <member type="way" ref="54518898" role=""/>
+  <member type="way" ref="787284930" role=""/>
+  <member type="way" ref="1464390938" role=""/>
+  <member type="way" ref="1460427184" role=""/>
+  <member type="way" ref="1426007788" role="route"/>
+  <member type="way" ref="274834545" role=""/>
+  <member type="way" ref="1525596340" role=""/>
+  <member type="way" ref="1544629810" role=""/>
+  <member type="way" ref="310422709" role=""/>
+  <member type="way" ref="372984462" role=""/>
+  <member type="way" ref="1525596343" role=""/>
+  <member type="way" ref="83812035" role=""/>
+  <member type="way" ref="240518243" role=""/>
+  <member type="way" ref="724698275" role=""/>
+  <member type="way" ref="1525596345" role=""/>
+  <member type="way" ref="297056853" role=""/>
+  <member type="way" ref="1544629813" role=""/>
+  <member type="way" ref="1350687713" role=""/>
+  <member type="way" ref="1544629815" role=""/>
+  <member type="way" ref="337068496" role=""/>
+  <tag k="colour" v="blue"/>
+  <tag k="construction" v="yes"/>
+  <tag k="description:en" v="סינגל הר עמשא בבנייה, חלק משביל ישראל לאופניים"/>
+  <tag k="description:he" v="סינגל הר עמשא, חלק משביל ישראל לאופניים"/>
+  <tag k="from" v="חורבת ענים"/>
+  <tag k="name" v="סינגל הר עמשא - ערד (IBT)"/>
+  <tag k="name:en" v="Amsa - Arad Singletrack"/>
+  <tag k="name:he" v="סינגל הר עמשא - ערד"/>
+  <tag k="network" v="rcn"/>
+  <tag k="route" v="mtb"/>
+  <tag k="to" v="הר עמשא"/>
+  <tag k="type" v="route"/>
+ </relation>
+ <relation id="19598237" visible="true" version="34" changeset="189805159" timestamp="2026-10-01T06:27:27Z" user="Tsur Halamish" uid="5556216">
+  <member type="relation" ref="19400157" role=""/>
+  <member type="relation" ref="19541733" role=""/>
+  <member type="relation" ref="21444251" role=""/>
+  <member type="relation" ref="10464160" role=""/>
+  <member type="relation" ref="10464161" role=""/>
+  <member type="relation" ref="10477887" role=""/>
+  <member type="relation" ref="7964494" role=""/>
+  <member type="relation" ref="3153817" role=""/>
+  <member type="relation" ref="4224517" role=""/>
+  <member type="relation" ref="3155352" role=""/>
+  <member type="relation" ref="4242012" role=""/>
+  <member type="relation" ref="12468443" role=""/>
+  <member type="relation" ref="4437649" role=""/>
+  <member type="relation" ref="3153810" role=""/>
+  <member type="relation" ref="3153811" role=""/>
+  <tag k="alt_name:en" v="IBT"/>
+  <tag k="colour" v="blue"/>
+  <tag k="description:en" v="The Israel Bike Trail (IBT) is spectacular mountain biking trail (MTB) in the south of Israel. At this point the route has two parts: Meitar to Neot Hakikar and Sde Boker to Eilat."/>
+  <tag k="description:he" v="שביל ישראל לאופניים נבנה לאופני הרים וחוצה את דרום הארץ באופן מרהיב. בשלב זה נבנו המקטעים בדרום: ממיתר לנאות הכיכר וגם משדה בוקר לאילת. בשנים הקרובות יחוברו שני אלה. הכוונה היא שבעתיד יחצה השביל את כל ישראל לאורכה."/>
+  <tag k="from" v="Arad"/>
+  <tag k="image" v="https://upload.wikimedia.org/wikipedia/commons/f/fe/IHM_%D7%A9%D7%91%D7%99%D7%9C_%D7%99%D7%A9%D7%A8%D7%90%D7%9C_%D7%9C%D7%90%D7%95%D7%A4%D7%A0%D7%99%D7%99%D7%9D.jpeg"/>
+  <tag k="image1" v="https://upload.wikimedia.org/wikipedia/commons/1/1f/IHM_שביל_ישראל_לאופניים_1.jpeg"/>
+  <tag k="name" v="שביל ישראל לאופניים (המלא)"/>
+  <tag k="name:en" v="Israel Bike Trail (end to end)"/>
+  <tag k="name:he" v="שביל ישראל לאופניים (המלא)"/>
+  <tag k="network" v="ncn"/>
+  <tag k="note" v="A super relation for IBT"/>
+  <tag k="operator" v="rtg"/>
+  <tag k="route" v="bicycle"/>
+  <tag k="to" v="Eilat"/>
+  <tag k="type" v="route"/>
+  <tag k="via" v="Sde Boker"/>
+  <tag k="website" v="https://ibt.org.il/he/"/>
+ </relation>
+ <relation id="21444251" visible="true" version="4" changeset="189789632" timestamp="2026-09-30T18:45:01Z" user="Tsur Halamish" uid="5556216">
+  <member type="way" ref="1562496388" role=""/>
+  <member type="way" ref="1562496387" role=""/>
+  <member type="way" ref="1499278152" role=""/>
+  <member type="way" ref="1375054123" role=""/>
+  <member type="way" ref="1375054121" role=""/>
+  <member type="way" ref="158436854" role=""/>
+  <member type="way" ref="1499278151" role=""/>
+  <member type="way" ref="1375054124" role=""/>
+  <member type="way" ref="1375054125" role=""/>
+  <member type="way" ref="1499278068" role=""/>
+  <member type="way" ref="31979688" role=""/>
+  <member type="way" ref="914474037" role=""/>
+  <member type="way" ref="1499278097" role=""/>
+  <member type="way" ref="158436845" role=""/>
+  <member type="way" ref="1499278064" role=""/>
+  <member type="way" ref="914474040" role=""/>
+  <member type="way" ref="914474038" role=""/>
+  <member type="way" ref="1499278031" role=""/>
+  <member type="way" ref="1562496390" role=""/>
+  <member type="way" ref="1203891414" role=""/>
+  <member type="way" ref="1562496391" role=""/>
+  <member type="way" ref="1203891415" role=""/>
+  <member type="way" ref="1203891418" role=""/>
+  <member type="way" ref="1203891417" role=""/>
+  <member type="way" ref="1203891419" role=""/>
+  <member type="way" ref="1203891421" role=""/>
+  <member type="way" ref="1203891422" role=""/>
+  <member type="way" ref="1203891423" role=""/>
+  <member type="way" ref="1562496393" role=""/>
+  <member type="way" ref="728079624" role=""/>
+  <member type="way" ref="1499278179" role=""/>
+  <member type="way" ref="1562496394" role=""/>
+  <member type="way" ref="1203891425" role=""/>
+  <member type="way" ref="1562496395" role=""/>
+  <member type="way" ref="1499277966" role=""/>
+  <member type="way" ref="175550321" role=""/>
+  <member type="way" ref="930328581" role=""/>
+  <member type="way" ref="1499278181" role=""/>
+  <member type="way" ref="573525775" role=""/>
+  <member type="way" ref="1429554734" role=""/>
+  <tag k="colour" v="blue"/>
+  <tag k="name" v="שביל ישראל לאופניים - קטע קישור בתוך העיר ערד"/>
+  <tag k="name:en" v="Israel Bike  Trail -Arad City Connection"/>
+  <tag k="name:he" v="שביל ישראל לאופניים - קטע קישור בתוך העיר ערד"/>
+  <tag k="network" v="lcn"/>
+  <tag k="route" v="bicycle"/>
+  <tag k="type" v="route"/>
+ </relation>
+</osm>

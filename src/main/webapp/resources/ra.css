@@ -148,6 +148,6 @@
 .graph p {
 	margin: 0;
 }
-.graph .end-node, .graph .closest-nodes {
-	margin-left: 2em;
+.graph .end-node, .graph .closest-nodes, .graph .closest-nodes div {
+	margin-left: 1em;
 }

@@ -6,12 +6,14 @@ import org.codehaus.jackson.map.ObjectMapper;
 import org.junit.Test;
 import org.osmsurround.ra.report.Report;
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.http.HttpHeaders;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.client.ClientHttpRequest;
 import org.springframework.http.client.ClientHttpResponse;
 import org.springframework.social.test.client.MockRestServiceServer;
 import org.springframework.social.test.client.RequestMatchers;
 import org.springframework.social.test.client.ResponseCreator;
+import org.springframework.social.test.client.ResponseCreators;
 import org.springframework.web.client.ResourceAccessException;
 import org.springframework.web.client.RestTemplate;
 import org.springframework.web.servlet.ModelAndView;
@@ -103,5 +105,26 @@ public class AnalyzeRelationControllerTest extends TestBase {
 	public void testApiError() throws Exception {
 		assertEquals("osm.api.error", getReport(HttpStatus.BAD_REQUEST).getErrorCode());
 		assertTrue(getJson(HttpStatus.FORBIDDEN).contains("\"errorCode\":\"osm.api.error\""));
+	}
+
+	@Test
+	public void testOverpassUnavailable() throws Exception {
+		AnalyzeRelationModel analyzeRelationModel = createModel();
+		analyzeRelationModel.setRelationId(TestUtils.RELATION_2206001_RHONE_SKATE);
+		TestUtils.prepareRestTemplateForRouteRelation(restTemplate, TestUtils.RELATION_2206001_RHONE_SKATE,
+				ResponseCreators.withResponse("", new HttpHeaders(), HttpStatus.GATEWAY_TIMEOUT, "Gateway Timeout"));
+		Report report = (Report)analyzeRelationController.get(analyzeRelationModel, null).getModel().get("report");
+		assertEquals("overpass.unavailable", report.getErrorCode());
+	}
+
+	@Test
+	public void testSuperRouteJson() throws Exception {
+		AnalyzeRelationModel analyzeRelationModel = createModel();
+		analyzeRelationModel.setRelationId(TestUtils.RELATION_14102853_CONTEMPLATIO);
+		TestUtils.prepareRestTemplateForRouteRelation(restTemplate, TestUtils.RELATION_14102853_CONTEMPLATIO);
+		String json = new com.fasterxml.jackson.databind.ObjectMapper().writeValueAsString(
+				analyzeRelationController.getJson(analyzeRelationModel, null));
+		assertTrue(json.contains("\"memberRoutes\":[{\"memberRoute\":{\"relationId\":14102852,"));
+		assertTrue(json.contains("\"gap\":{\"inside\":true,"));
 	}
 }

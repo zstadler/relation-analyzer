@@ -25,6 +25,7 @@ public class EndNodeDistances {
 
 	private Node node;
 	private Collection<NodeDistance> distances;
+	private MemberRouteReport memberRoute;
 
 	public EndNodeDistances(Node node, Collection<NodeDistance> distances) {
 		this.node = node;
@@ -37,6 +38,14 @@ public class EndNodeDistances {
 
 	public Collection<NodeDistance> getDistances() {
 		return distances;
+	}
+
+	public MemberRouteReport getMemberRoute() {
+		return memberRoute;
+	}
+
+	void setMemberRoute(MemberRouteReport memberRoute) {
+		this.memberRoute = memberRoute;
 	}
 
 }

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (4163589 spike-06.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <relation id="14102852" visible="true" version="4" changeset="154185167" timestamp="2024-07-20T15:48:07Z" user="GeoAndi" uid="16771983">
+  <member type="relation" ref="14102851" role=""/>
+  <member type="relation" ref="15081659" role=""/>
+  <member type="relation" ref="17859075" role=""/>
+  <tag k="distance" v="39"/>
+  <tag k="from" v="Neumarkt"/>
+  <tag k="name" v="Contemplatio Neumarkt - Freystadt"/>
+  <tag k="network" v="rwn"/>
+  <tag k="operator" v="Innehalten Region"/>
+  <tag k="osmc:status" v="incomplete"/>
+  <tag k="osmc:symbol" v="blue:blue_round::C:white"/>
+  <tag k="pilgrimage" v="yes"/>
+  <tag k="roundtrip" v="no"/>
+  <tag k="route" v="hiking"/>
+  <tag k="to" v="Freystadt"/>
+  <tag k="type" v="superroute"/>
+  <tag k="website" v="https://www.innehalten-region.de/contemplatio/wegstrecke-neumarkt-freystadt"/>
+  <tag k="website:2" v="https://www.tourismus-neumarkt.de/wege/pilgerweg_contemplatio-3204/"/>
+  <tag k="website:3" v="https://freystadt.de/tourismus-freizeit/radtouren-wanderwege/wanderwege/contemplatio/"/>
+ </relation>
+ <relation id="14102853" visible="true" version="3" changeset="171804562" timestamp="2025-09-11T21:46:27Z" user="GeoAndi" uid="16771983">
+  <member type="relation" ref="14102852" role=""/>
+  <tag k="distance" v="250"/>
+  <tag k="incomplete" v="yes"/>
+  <tag k="name" v="Contemplatio - Der Pilgerweg zu dir selbst!"/>
+  <tag k="network" v="rwn"/>
+  <tag k="operator" v="Innehalten Region"/>
+  <tag k="osmc:symbol" v="blue:blue_round::C:white"/>
+  <tag k="pilgrimage" v="yes"/>
+  <tag k="roundtrip" v="no"/>
+  <tag k="route" v="hiking"/>
+  <tag k="type" v="superroute"/>
+  <tag k="website" v="https://www.innehalten-region.de/#c96"/>
+ </relation>
+</osm>

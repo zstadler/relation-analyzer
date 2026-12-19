@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="Overpass API">
+  <node id="900101" lat="47.0000000" lon="8.0000000"/>
+  <node id="900102" lat="47.0010000" lon="8.0000000"/>
+  <node id="900103" lat="47.0020000" lon="8.0000000"/>
+  <node id="900104" lat="47.0030000" lon="8.0000000"/>
+  <way id="900010">
+    <nd ref="900101"/>
+    <nd ref="900102"/>
+    <tag k="highway" v="path"/>
+  </way>
+  <way id="900011">
+    <nd ref="900102"/>
+    <nd ref="900103"/>
+    <tag k="highway" v="path"/>
+  </way>
+  <way id="900012">
+    <nd ref="900103"/>
+    <nd ref="900104"/>
+    <tag k="highway" v="path"/>
+  </way>
+  <relation id="900001" version="1" timestamp="2026-12-01T10:00:00Z" changeset="1" uid="1" user="test">
+    <member type="relation" ref="900002" role=""/>
+    <member type="relation" ref="900003" role=""/>
+    <tag k="name" v="Cycle test"/>
+    <tag k="type" v="superroute"/>
+  </relation>
+  <relation id="900002" version="1" timestamp="2026-12-01T10:00:00Z" changeset="1" uid="1" user="test">
+    <member type="way" ref="900010" role=""/>
+    <member type="way" ref="900011" role=""/>
+    <tag k="name" v="Stage A"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="900003" version="1" timestamp="2026-12-01T10:00:00Z" changeset="1" uid="1" user="test">
+    <member type="relation" ref="900002" role=""/>
+    <member type="relation" ref="900004" role=""/>
+    <member type="relation" ref="900001" role=""/>
+    <tag k="name" v="Section B"/>
+    <tag k="type" v="superroute"/>
+  </relation>
+  <relation id="900004" version="1" timestamp="2026-12-01T10:00:00Z" changeset="1" uid="1" user="test">
+    <member type="way" ref="900012" role=""/>
+    <tag k="name" v="Stage C"/>
+    <tag k="type" v="route"/>
+  </relation>
+</osm>

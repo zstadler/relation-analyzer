@@ -28,6 +28,7 @@ public class Report {
     private RelationRating relationRating;
     private RelationInfo relationInfo;
     private List<ReportItem> reportItems;
+    private List<MemberRouteReport> memberRoutes;
     private RelationStatistics highwayStatistics;
     private RelationStatistics surfaceStatistics;
     private String elevationProfileJson;
@@ -78,6 +79,14 @@ public class Report {
 
     public void setReportItems(List<ReportItem> reportItems) {
         this.reportItems = reportItems;
+    }
+
+    public List<MemberRouteReport> getMemberRoutes() {
+        return memberRoutes;
+    }
+
+    public void setMemberRoutes(List<MemberRouteReport> memberRoutes) {
+        this.memberRoutes = memberRoutes;
     }
 
     public RelationStatistics getHighwayStatistics() {
