@@ -3,7 +3,7 @@
 		<a href="#">Back to top</a>
 	</p>
 	<p>
-		Contact: support(a t)mapeak(d o t)com, Originally made by <a href="https://www.grundid.de">GrundID GmbH</a>,
+		Originally made by <a href="https://www.grundid.de">GrundID GmbH</a>,
 			enhanced and hosted by <a href="https://mapeak.com">Mapeak</a> - Data by <a
 			href="https://www.openstreetmap.org/">OpenStreetMap</a>, Source code: <a
 			href="https://github.com/zstadler/relation-analyzer">@GitHub</a> - Ver. <c:choose><c:when
