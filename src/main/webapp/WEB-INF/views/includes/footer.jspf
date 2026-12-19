@@ -3,10 +3,11 @@
 		<a href="#">Back to top</a>
 	</p>
 	<p>
-		Contact: as(a t)nitegate(d o t)de, Made by <a href="http://www.grundid.de">GrundID GmbH</a> - Data by <a
-			href="http://www.openstreetmap.org/">OpenStreetMap</a>, Source code: <a
-			href="https://github.com/grundid/relation-analyzer">@GitHub</a> - Ver. ${version}
+		Originally made by <a href="https://www.grundid.de">GrundID GmbH</a>,
+			enhanced and hosted by <a href="https://mapeak.com">Mapeak</a> - Data by <a
+			href="https://www.openstreetmap.org/">OpenStreetMap</a>, Source code: <a
+			href="https://github.com/zstadler/relation-analyzer">@GitHub</a> - Ver. <c:choose><c:when
+			test="${fn:length(version) == 40}"><a href="https://github.com/zstadler/relation-analyzer/commit/${version}">${fn:substring(version, 0, 7)}</a></c:when><c:otherwise>${version}</c:otherwise></c:choose>
 	</p>
-	<div class="g-plus" data-href="https://plus.google.com/104853427339662862228" rel="author" data-height="69" data-width="170"></div>	
 </footer>
 

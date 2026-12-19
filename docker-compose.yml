@@ -3,7 +3,10 @@ services:
   relation-analyzer:
     image: ${DOCKERHUB_USERNAME:-zstadler}/relation-analyzer
     restart: always
-    build: .
+    build:
+      context: .
+      args:
+        REVISION: ${REVISION:-}
     ports:
       - 80:8080
     environment:
