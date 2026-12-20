@@ -18,5 +18,8 @@ COPY --from=build /build/ROOT /usr/local/tomcat/webapps/ROOT
 
 COPY docker-entrypoint.sh /
 
+HEALTHCHECK --interval=10s --timeout=3s --start-period=30s --start-interval=1s \
+    CMD curl -sf -o /dev/null http://localhost:8080/ || exit 1
+
 CMD ["/docker-entrypoint.sh"]
 
