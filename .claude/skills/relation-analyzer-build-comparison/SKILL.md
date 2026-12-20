@@ -10,13 +10,12 @@ Use this in reviews of changes (the "compare old and new behavior" step), or to 
 ## Setup (once per session)
 
 1. JDK 8: `apt-get install -y openjdk-8-jdk-headless`; use `JAVA_HOME=/usr/lib/jvm/java-8-openjdk-amd64` and `LANG=C.UTF-8` for every Maven and Tomcat command.
-2. Maven settings outside the repo, mirroring `terracotta-releases` to `https://repo.terracotta.org/maven2` (Maven 3.8+ blocks the `http` repository that `ehcache` 2.4.3 needs). Pass it with `-s`.
-3. Tomcat 9: download `org/apache/tomcat/tomcat/<9.0.x>/tomcat-<9.0.x>.zip` from `https://repo.maven.apache.org/maven2` (retry on HTTP 429) and unzip it twice: one copy for the new build on port 8080, one for the old build with `port="8081"` and shutdown `port="8006"` in `conf/server.xml`. Run `chmod +x bin/*.sh` in both.
+2. Tomcat 9: download `org/apache/tomcat/tomcat/<9.0.x>/tomcat-<9.0.x>.zip` from `https://repo.maven.apache.org/maven2` (retry on HTTP 429) and unzip it twice: one copy for the new build on port 8080, one for the old build with `port="8081"` and shutdown `port="8006"` in `conf/server.xml`. Run `chmod +x bin/*.sh` in both.
 
 ## Build both versions
 
-1. Old: `git worktree add <old-dir> origin/deployment`, then `mvn -B -s <settings> clean package -DskipTests` there.
-2. New: `mvn -B -s <settings> clean package` in the branch checkout, which runs the tests. Add `-Dapp.revision=<40-char commit>` to see the footer as published images show it.
+1. Old: `git worktree add <old-dir> origin/deployment`, then `mvn -B clean package -DskipTests` there.
+2. New: `mvn -B clean package` in the branch checkout, which runs the tests. Add `-Dapp.revision=<40-char commit>` to see the footer as published images show it.
 3. Deploy each WAR by unpacking it as `webapps/ROOT` (clear `work/` and `temp/` first), with absolute paths inside `(cd ... && jar xf ...)`.
 4. Start each with `CATALINA_OPTS="-DoverpassUrl=https://mapeak.com/api/interpreter -Xmx512m -Dfile.encoding=UTF-8" CATALINA_BASE=<dir> CATALINA_HOME=<dir> <dir>/bin/catalina.sh start`, and wait until `/` answers 200.
 

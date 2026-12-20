@@ -29,7 +29,7 @@ import java.util.Set;
 import java.util.SortedSet;
 import java.util.TreeSet;
 
-import org.codehaus.jackson.map.ObjectMapper;
+import com.fasterxml.jackson.databind.ObjectMapper;
 import org.osmsurround.ra.analyzer.MemberRoute;
 import org.osmsurround.ra.analyzer.RouteMemberFilter;
 import org.osmsurround.ra.analyzer.RouteRelation;

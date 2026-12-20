@@ -2,7 +2,7 @@ package org.osmsurround.ra;
 
 import static org.junit.Assert.*;
 
-import org.codehaus.jackson.map.ObjectMapper;
+import com.fasterxml.jackson.databind.ObjectMapper;
 import org.junit.Test;
 import org.osmsurround.ra.report.Report;
 import org.springframework.beans.factory.annotation.Autowired;

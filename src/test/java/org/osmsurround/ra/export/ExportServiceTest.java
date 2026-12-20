@@ -10,6 +10,9 @@ import org.osmsurround.ra.TestUtils;
 import org.osmtools.ra.context.AnalyzerContext;
 import org.springframework.beans.factory.annotation.Autowired;
 
+import com.fasterxml.jackson.databind.JsonNode;
+import com.fasterxml.jackson.databind.ObjectMapper;
+
 public class ExportServiceTest extends TestBase {
 
 	@Autowired
@@ -29,5 +32,13 @@ public class ExportServiceTest extends TestBase {
 		ByteArrayOutputStream byteArrayOutputStream = new ByteArrayOutputStream();
 		exportService.export(analyzerContext, byteArrayOutputStream, "json");
 		assertTrue(byteArrayOutputStream.size() > 0);
+		JsonNode featureCollection = new ObjectMapper().readTree(byteArrayOutputStream.toByteArray());
+		assertEquals("FeatureCollection", featureCollection.path("type").asText());
+		JsonNode feature = featureCollection.path("features").path(0);
+		assertEquals("Feature", feature.path("type").asText());
+		assertEquals("MultiLineString", feature.path("geometry").path("type").asText());
+		JsonNode position = feature.path("geometry").path("coordinates").path(0).path(0);
+		assertTrue(position.isArray());
+		assertEquals(2, position.size());
 	}
 }
