@@ -11,7 +11,6 @@ Spring MVC 3.2 web application (Java 8, JSP, Tomcat 9) that analyzes OpenStreetM
 ## Building and testing
 
 - Use JDK 8, and run Maven with `LANG=C.UTF-8`, otherwise the charset test fails.
-- Maven 3.8 and newer block the `http` Terracotta repository that `ehcache` 2.4.3 needs. Locally, mirror `terracotta-releases` to `https://repo.terracotta.org/maven2` in a `settings.xml` passed with `-s`. The Docker build is not affected.
 - `mvn package` runs all unit tests. The Docker build runs `mvn package` too and stops when a test fails.
 - `src/test/smoke/smoke-test --base-url=<url>` checks a running instance, using live OSM and Overpass data. Set `REVISION` to the built commit to check the footer version.
 - To run the WAR locally, unpack it as `webapps/ROOT` of a Tomcat 9 (the zip is on Maven Central as `org.apache.tomcat:tomcat`) and set `CATALINA_OPTS="-DoverpassUrl=https://mapeak.com/api/interpreter"`.

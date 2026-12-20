@@ -6,7 +6,7 @@ import java.util.Map;
 import java.util.Map.Entry;
 import java.util.TreeSet;
 
-import org.codehaus.jackson.map.ObjectMapper;
+import com.fasterxml.jackson.databind.ObjectMapper;
 import org.osmtools.taginfo.KeysValues;
 import org.osmtools.taginfo.KeysValuesResponse;
 import org.osmtools.taginfo.Pagination;
