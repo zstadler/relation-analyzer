@@ -13,9 +13,5 @@
 				<spring:message code="button.analyze" />
 			</button>
 		</div>
-		<div class="controls">
-			<label class="checkbox"> <form:checkbox path="noCache" />&nbsp;<spring:message code="label.no.cache" />
-			</label>
-		</div>
 	</form:form>
 </div>
