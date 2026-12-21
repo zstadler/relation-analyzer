@@ -144,6 +144,7 @@ class SmokeTest:
     self.check(19, "footer credits", "github.com/zstadler/relation-analyzer" in footer and "https://mapeak.com" in footer and "plus.google" not in footer, "")
     revision = os.environ.get("REVISION", "")
     self.check(19, "footer version", ("/commit/%s\">%s</a>" % (revision, revision[:7])) in footer if revision else "Ver. " in footer, revision[:7])
+    self.check(20, "map report link", 'href="analyzeRelation?relationId=5504331"' in self.get("analyzeMap", {"relationId": "5504331"})[1], "")
 
   def run_unavailable(self):
     """Check the message shown when the Overpass server cannot be reached."""
