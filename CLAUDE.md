@@ -27,7 +27,7 @@ Spring MVC 3.2 web application (Java 8, JSP, Tomcat 9) that analyzes OpenStreetM
 - `RouteRelationLoaderService` replaces the library's loader (`@Primary`). For a `route` or `superroute` with route members, it loads the whole member route tree in one Overpass request, checks that the relation versions match the `/full` response, and flattens the ways into a `RouteRelation` with `MemberRoute`s. A version mismatch shows `overpass.outdated` and logs an `INFO` line.
 - Ways shared between member routes are kept once per member route, since the route really travels them twice.
 - `/analyzeRelation/json` is written by Jackson 2, so JSON annotations must come from `com.fasterxml.jackson`.
-- The `relation` cache never expires; the "no cache" option is the only way to see later edits (issue #6).
+- Every report loads the relation again; there is no relation cache (issue #6).
 - Messages live in `content.properties` and `content_de.properties` (German uses "du"); `MessagesTest` checks that each error code listed in it has a message and a `.desc` text in both files.
 - The footer version is the commit passed to the Docker build as `REVISION`, otherwise the `pom.xml` version.
 

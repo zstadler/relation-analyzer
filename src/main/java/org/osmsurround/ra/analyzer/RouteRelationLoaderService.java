@@ -27,7 +27,6 @@ import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.beans.factory.annotation.Value;
-import org.springframework.cache.annotation.Cacheable;
 import org.springframework.context.annotation.Primary;
 import org.springframework.http.HttpStatus;
 import org.springframework.stereotype.Service;
@@ -58,7 +57,6 @@ public class RouteRelationLoaderService extends RelationLoaderService {
 	}
 
 	@Override
-	@Cacheable("relation")
 	public Relation loadRelation(long relationId) {
 		Osm osm = loadFull(relationId);
 		Map<Long, OsmRelation> osmRelations = mapRelations(osm);
