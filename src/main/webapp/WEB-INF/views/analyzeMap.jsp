@@ -17,7 +17,7 @@
 	<%@ include file="includes/header.jspf"%>
 	<div class="container">
 		<div id="map" style="position: absolute; left: 5px; right: 5px; bottom: 5px; top: 46px;"></div>
-		<a class="btn" href="analyzeRelation?relationId=${report.relationInfo.relationId}" style="position: absolute; left: 50px; top: 56px; z-index: 10;"><spring:message code="button.analyze" /></a>
+		<a class="btn" href="analyzeRelation?relationId=${report.relationInfo.relationId}" style="position: absolute; left: 50px; top: 56px; z-index: 10;" title="<spring:message code="button.show.report.hint" />"><spring:message code="button.show.report" /></a>
 		<%@ include file="includes/footer.jspf"%>
 	</div>
 	<!-- /container -->
