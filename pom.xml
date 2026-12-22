@@ -17,7 +17,6 @@
 		<config.mail.hostname />
 		<config.mail.username />
 		<config.mail.password />
-		<config.srtmDataDirectory>\\\\alpha\\Data\\data\\srtm\\dds.cr.usgs.gov\\srtm\\version2_1\\SRTM3\\Eurasia</config.srtmDataDirectory>
 	</properties>
 
 	<profiles>
@@ -25,7 +24,6 @@
 			<id>build-prd</id>
 			<properties>
 				<config.build.type>PRD</config.build.type>
-				<config.srtmDataDirectory>/storage/srtm/dds.cr.usgs.gov/srtm/version2_1/SRTM3/Eurasia</config.srtmDataDirectory>
 			</properties>
 			<build>
 				<finalName>ROOT</finalName>
@@ -35,7 +33,6 @@
 			<id>build-test</id>
 			<properties>
 				<config.build.type>TEST</config.build.type>
-				<config.srtmDataDirectory>/storage/srtm/dds.cr.usgs.gov/srtm/version2_1/SRTM3/Eurasia</config.srtmDataDirectory>
 			</properties>
 			<build>
 				<finalName>TEST</finalName>
