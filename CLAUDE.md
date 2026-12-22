@@ -7,6 +7,7 @@ Spring MVC 3.2 web application (Java 8, JSP, Tomcat 9) that analyzes OpenStreetM
 - `deployment` is the default and integration branch. Feature branches start from it and are squash-merged into it.
 - Pushes to `deployment` publish the Docker image [`zstadler/relation-analyzer`](https://hub.docker.com/r/zstadler/relation-analyzer) (`latest` and `sha-<commit>`) to Docker Hub. Pull requests only build it.
 - Set `OVERPASS_URL` when running the image. Production points it to a local [`wiktorn/overpass-api`](https://hub.docker.com/r/wiktorn/overpass-api) container.
+- `VALHALLA_URL` overrides the Valhalla server of the elevation profile, by default `https://valhalla1.openstreetmap.de`. Production points it to a local Valhalla container.
 
 ## Building and testing
 

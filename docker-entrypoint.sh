@@ -8,9 +8,5 @@ if [ -n "${RA_MAX_HEAP}" ] ; then
     CATALINA_OPTS="${CATALINA_OPTS} -Xmx${RA_MAX_HEAP}"
 fi
 
-if [ -n "${SRTM_DIRECTORY}" ] ; then
-    CATALINA_OPTS="${CATALINA_OPTS} -DsrtmDataDirectory=${SRTM_DIRECTORY}"
-fi
-
 export CATALINA_OPTS
 exec catalina.sh run

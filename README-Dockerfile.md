@@ -9,7 +9,8 @@ server. The image supports following environment variables:
   `https://overpass-api.de/api/interpreter`
 * `RA_MAX_HEAP` - maximum Java heap size, by default `512m`; set it empty to
   use the JVM default
-* `SRTM_DIRECTORY` - directory where SRTM files are available
+* `VALHALLA_URL` - Valhalla server URL for the elevation profile, by default
+  `https://valhalla1.openstreetmap.de`
 
 
 You can build the image using command:

@@ -8,7 +8,7 @@
 
 	<context:component-scan base-package="org.osmsurround.ra,org.osmtools.taginfo,org.osmtools.ra" />
 
-	<context:property-placeholder location="classpath:config.properties" />
+	<context:property-placeholder location="classpath:config.properties,classpath:test.properties" local-override="true" />
 
 	<bean id="restTemplate" class="org.springframework.web.client.RestTemplate">
 		<property name="messageConverters">
